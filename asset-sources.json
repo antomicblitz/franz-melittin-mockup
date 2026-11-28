@@ -1,6 +1,6 @@
 {
   "source": "FRANZ Skincare USA public storefront",
-  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only.",
+  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only. AI-generated concept renders live under assets/generated/derived and are labelled as generated wherever they appear.",
   "direct_urls": [
     {
       "name": "toner",
@@ -82,6 +82,53 @@
     {
       "file": "assets/official/derived/delivery-liquid.png",
       "source": "https://franzskincareusa.com/cdn/shop/files/liquid_01.png?v=1778583745&width=1200"
+    }
+  ],
+  "generated": [
+    {
+      "file": "assets/generated/derived/hero-glass.jpg",
+      "used_on": "index.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-hero-glass.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-hero-glass.png",
+      "seed": 20261128,
+      "note": "AI concept rendering of a notional bottle. Not official Franz product photography and not the actual pack of any Franz SKU."
+    },
+    {
+      "file": "assets/generated/derived/science-macro.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-science-macro.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-science-macro.png",
+      "seed": 77021,
+      "note": "AI concept rendering. Not microscopy, laboratory imagery or experimental data."
+    },
+    {
+      "file": "assets/generated/derived/pdp-toner.jpg",
+      "used_on": "products/meli-cica-trouble-control-toner-150ml.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-pdp-toner.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-pdp-toner.png",
+      "seed": 41001,
+      "note": "AI concept rendering. The bottle shown is not the actual Meli-Cica Toner pack."
+    },
+    {
+      "file": "assets/generated/derived/pdp-patch.jpg",
+      "used_on": "products/early-spot-patch.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-pdp-patch.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-pdp-patch.png",
+      "seed": 41002,
+      "note": "AI concept rendering. The patches shown are not the actual Early Spot Patch pack."
+    },
+    {
+      "file": "assets/generated/derived/pdp-scalp.jpg",
+      "used_on": "products/meli-care-scalp-clear-ampoule-15ml.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-pdp-scalp.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-pdp-scalp.png",
+      "seed": 41003,
+      "note": "AI concept rendering. The ampoule shown is not the actual Meli-Care Scalp Clear pack."
     }
   ]
 }
