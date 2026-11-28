@@ -1,6 +1,8 @@
 # FRANZ / SP²TX Melittin science website concept
 
-Standalone, responsive HTML/CSS/JS concept site for internal FRANZ and SP²TX stakeholder review. It is not an approved marketing asset, a formulation change or a finished-product test.
+A premium consumer-facing ingredient story for internal FRANZ and SP²TX demonstration. It is not approved advertising, a formulation change or a finished-product test.
+
+This version assumes a hypothetical scenario in which Youngho's planned experiments completed successfully and met their intended objectives. The purpose is to show how favourable results could strengthen Franz ingredient marketing. Illustrative evidence panels describe direction only and show no measured values.
 
 ## Run the demo
 
@@ -10,32 +12,29 @@ Open `index.html` directly, or serve the folder:
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000/science.html`. Start at `index.html` to demonstrate navigation, then choose Science or a featured product. The site needs no build step, package install, backend, analytics, checkout or runtime network requests. External links open only when clicked.
+Then open `http://localhost:8000/science.html`. Start at `index.html` for the full navigation flow. The site needs no build step, backend, analytics or checkout.
 
-## Pages
+## The story
 
-- `index.html`: discover page.
-- `science.html`: consumer-facing ingredient story: blemish biology, inflammatory signalling, keratinocyte behaviour, molecular identity, published evidence, precision manufacturing, SP²TX research, products, FAQ and sources.
-- `collection.html`: Meli-Cica collection concept.
-- `products/`: toner, spot patch and scalp ampoule concepts with product-specific ingredient panels.
+The science page follows six steps: why skin gets irritated, meet melittin, the calming response, skin renewal, precision manufacturing and Franz products. Each main section has a short headline, one or two plain sentences and a meaningful visual. Technical detail, assay methods and references are in native `<details>` elements.
 
-## Scientific implementation
+Every page carries a discreet site-wide notice: "Internal concept · assumes successful experimental outcomes · not approved advertising".
 
-- `partials/`: self-contained HTML sections compiled into `science.html` during integration. They are not loaded at runtime.
-- `assets/css/franz-*.css`, `assets/js/franz-*.js`: namespaced vanilla CSS/JS for the mechanism explainers, evidence charts, biotech section and product panels. No framework.
-- `data/evidence.json`: per-figure metadata for model, treatment, concentration, endpoint, control, source and uncertainty. Published figures use only values verified against the primary papers.
-- `SOURCES.md`, `asset-sources.json`: citations, asset provenance and unresolved evidence limitations.
-
-Animations have visible Pause/Replay controls, respect `prefers-reduced-motion`, and degrade to labelled static diagrams. The science page has a sticky section nav and native disclosure panels for technical detail.
+- `index.html`: discover page with an official Franz toner photograph in the Meet melittin feature.
+- `science.html`: the full ingredient story, with the generated hero video, interactive diagrams and compact evidence panels.
+- `collection.html` and `products/`: official Franz product photography and product-specific ingredient lines that link into the relevant science sections.
+- `partials/` and `assets/css/franz-*.css`, `assets/js/franz-*.js`: reusable visual components. No framework.
+- `data/evidence.json`: metadata for the published figures kept in expandable evidence panels.
+- `SOURCES.md` and `asset-sources.json`: citations, asset provenance and unresolved limitations.
 
 ## Claims and limits
 
-Published cell and animal findings are attributed to their papers and models. They are independent research, not SP²TX data and not human clinical evidence. SP²TX work is presented as objectives with empty reusable data slots. The minimum programme has no antimicrobial assay against acne-associated bacteria. No claim is made that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. No finished-product result is attributed to melittin alone. Current Franz listings describe bee-derived melittin in the toner and S-melittin on an earlier patch listing; any ingredient transition remains a concept pending confirmation. The scalp ampoule keeps its own positioning without scalp-specific extrapolation.
+Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. The SP²TX outcome panels are hypothetical illustrations with no measured values. The programme objective cards are not timelines or pending-result placeholders in the visible narrative. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store claims remain attributed to the Franz US product pages.
 
 ## Hosting and access
 
-The repository currently backs a GitHub Pages site from branch `main` at `https://antomicblitz.github.io/franz-melittin-mockup/`. Private Pages was unavailable on the authenticated account, so the repository and Pages site are public. No-index is set in page metadata and `robots.txt`, but no-index is not access control. Do not treat this site as access-protected. For internal sharing, use an authenticated channel and do not publish as approved consumer marketing.
+The repository backs a GitHub Pages site from `main` at `https://antomicblitz.github.io/franz-melittin-mockup/`. The repository and Pages site are public because private Pages was unavailable on the authenticated account. `noindex` is set in page metadata and `robots.txt`, but no-index is not access control. Do not publish this concept as approved consumer marketing.
 
 ## Validation
 
-Static checks cover all local references and anchors, JSON parsing, CSS braces and `node --check` on every JS file. Browser verification covered six HTML pages at 1440x900 and 390x844 with zero console errors and zero failed requests, plus keyboard focus, pause/replay, disclosure toggles and reduced-motion emulation. Final screenshots were captured to the session temp directory and inspected visually.
+Static checks cover local references and anchors, JSON parsing, JS syntax and whitespace. Browser verification covers all pages at desktop and mobile widths, interactive controls, keyboard focus and reduced-motion emulation. Full-page and section screenshots are captured and inspected before delivery.
