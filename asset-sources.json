@@ -1,6 +1,6 @@
 {
   "source": "FRANZ Skincare USA public storefront",
-  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only. AI-generated concept renders live under assets/generated/derived and the animated hero lives under assets/generated; their provenance and seeds are recorded here and in SOURCES.md.",
+  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only. AI-generated concept renders live under assets/generated/derived, the animated hero lives under assets/generated, and published-study citations are recorded below and in SOURCES.md.",
   "direct_urls": [
     {
       "name": "toner",
@@ -183,6 +183,60 @@
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-study-response.png",
       "seed": 63003,
       "note": "AI editorial still life of a sphere and droplets on a dish. Not a cell model, microscopy or assay data."
+    },
+    {
+      "file": "assets/generated/derived/skin-problem.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-skin-problem.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-skin-problem.png",
+      "seed": 71001,
+      "note": "Stylized 3D illustration of a skin cross-section with a follicle, sebaceous gland and immune cells, used for the blemish-problem section. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+    },
+    {
+      "file": "assets/generated/derived/mechanism-inflammation.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-mechanism-inflammation.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-mechanism-inflammation.png",
+      "seed": 71008,
+      "note": "Stylized 3D illustration of an immune cell and glowing inflammatory signalling particles, used for the inflammation mechanism. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+    },
+    {
+      "file": "assets/generated/derived/mechanism-keratinocytes.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-mechanism-keratinocytes.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-mechanism-keratinocytes.png",
+      "seed": 71003,
+      "note": "Stylized 3D illustration of human keratinocyte skin cells, used for the skin-cell behaviour mechanism. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+    },
+    {
+      "file": "assets/generated/derived/peptide-structure.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-peptide-structure.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-peptide-structure.png",
+      "seed": 71009,
+      "note": "Stylized molecular render of a single helical peptide chain, used for the defined-molecule and research-leadership sections. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+    },
+    {
+      "file": "assets/generated/derived/biotech-synthesis.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-biotech-synthesis.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-biotech-synthesis.png",
+      "seed": 71006,
+      "note": "Editorial laboratory photograph for the synthetic-versus-natural biotechnology section. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+    },
+    {
+      "file": "assets/generated/derived/research-cells.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-research-cells.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-research-cells.png",
+      "seed": 71007,
+      "note": "Stylized laboratory scene with a multiwell cell culture plate, used for the SP2TX programme section. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
     }
   ],
   "video": {
@@ -196,5 +250,36 @@
     "output": "/home/antonio/gen-videos/sp2tx-toner-apply.mp4",
     "format": "H.264 MP4, 1152x768, 24fps, 124 frames, 5.167 s, with AAC audio",
     "note": "AI image-to-video animation seeded from an official Franz lifestyle photograph. The motion is generated, not a recording of a real person applying a real product, and no visible disclaimer is shown on the page."
-  }
+  },
+  "published_evidence": [
+    {
+      "citation": "Lee WR et al., J Invest Dermatol 2014;134(7):1922-1930. doi:10.1038/jid.2014.75. PMID:24496237",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24496237/",
+      "finding": "Melittin suppressed pro-inflammatory cytokine expression in heat-killed Propionibacterium acnes-stimulated HaCaT keratinocytes through regulation of NF-kB and MAPK signalling; in a mouse ear model melittin-treated ears showed reduced swelling and granulomatous responses.",
+      "used_on_page": "Skin problem and inflammation mechanism sections"
+    },
+    {
+      "citation": "Sommer A et al., J Biol Chem 2012;287(28):23678-89. doi:10.1074/jbc.M112.362756. PMID:22613720",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22613720/",
+      "finding": "In human HaCaT keratinocytes melittin induced ADAM-mediated E-cadherin shedding and TGF-alpha release, EGFR transactivation and ERK1/2 phosphorylation, followed by increased keratinocyte proliferation and enhanced cell migration.",
+      "used_on_page": "Skin-cell behaviour mechanism"
+    },
+    {
+      "citation": "Park HJ et al., J Inflamm (Lond) 2008;5:7. doi:10.1186/1476-9255-5-7. PMID:18507870",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18507870/",
+      "finding": "In RAW264.7 cells melittin inhibited LPS-induced JNK activation and NF-kB-dependent iNOS and COX-2 expression, reducing nitric oxide and PGE2 production.",
+      "used_on_page": "Inflammation mechanism section"
+    },
+    {
+      "citation": "Praphawilai P et al., Insects 2024;15(2):109. doi:10.3390/insects15020109. PMCID:PMC10888738",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10888738/",
+      "finding": "MEL-AM (A. mellifera melittin) at 10 ug/mL inhibited nitric oxide production in LPS-stimulated RAW264.7 macrophages by 31.65 +/- 6.52% after 24 h, at concentrations described as non-cytotoxic. Normalized to the stimulated control this is 68.4% of control.",
+      "chart_values": {
+        "lps_control_percent": 100,
+        "melittin_10ugml_percent": 68.4,
+        "reduction_percent": 31.7
+      },
+      "used_on_page": "Evidence chart"
+    }
+  ]
 }
