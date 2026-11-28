@@ -1,6 +1,7 @@
 # Provenance originals and tooling stay in the repository; they are not part of
 # the deployed bundle. Pages reference only assets/official/derived/,
-# assets/generated/derived/, the root SVGs and data/products.json.
+# assets/generated/derived/, the animated hero MP4 in assets/generated/,
+# the root SVGs and data/products.json.
 assets/official/*.jpg
 assets/official/*.png
 assets/official/*.webp

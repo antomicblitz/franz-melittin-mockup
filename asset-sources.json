@@ -1,6 +1,6 @@
 {
   "source": "FRANZ Skincare USA public storefront",
-  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only. AI-generated concept renders live under assets/generated/derived; their provenance and seeds are recorded here and in SOURCES.md.",
+  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only. AI-generated concept renders live under assets/generated/derived and the animated hero lives under assets/generated; their provenance and seeds are recorded here and in SOURCES.md.",
   "direct_urls": [
     {
       "name": "toner",
@@ -184,5 +184,17 @@
       "seed": 63003,
       "note": "AI editorial still life of a sphere and droplets on a dish. Not a cell model, microscopy or assay data."
     }
-  ]
+  ],
+  "video": {
+    "file": "assets/generated/sp2tx-toner-apply.mp4",
+    "used_on": "science.html (hero)",
+    "origin": "Generated for this prototype by the video-gen MCP (video_generate, MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
+    "first_frame": "assets/official/derived/delivery-lifestyle.jpg",
+    "first_frame_source": "https://franzskincareusa.com/cdn/shop/files/brand21.jpg?v=1779090736&width=1200",
+    "prompt": "A serene woman gracefully applying facial toner: she gently pats the toner onto her cheek and face with her fingertips, eyes soft and calm, subtle natural motion of her hand and face, soft diffused daylight, gentle almost imperceptible camera drift, editorial skincare commercial, photorealistic smooth motion, consistent identity and framing with the first frame, no text, no captions, no watermark, no logos",
+    "seed": 424242,
+    "output": "/home/antonio/gen-videos/sp2tx-toner-apply.mp4",
+    "format": "H.264 MP4, 1152x768, 24fps, 124 frames, 5.167 s, with AAC audio",
+    "note": "AI image-to-video animation seeded from an official Franz lifestyle photograph. The motion is generated, not a recording of a real person applying a real product, and no visible disclaimer is shown on the page."
+  }
 }
