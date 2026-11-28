@@ -1,0 +1,123 @@
+/* Product before/after demonstration additions. Namespaced demo-/ref; uses global CSS variables. */
+
+.demo-switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 18px 34px 0;
+  font-size: .88rem;
+}
+
+.demo-label {
+  color: var(--muted);
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.demo-switch a,
+.demo-current {
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 6px 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.demo-switch a:hover {
+  background: var(--pale);
+  border-color: var(--gold);
+}
+
+.demo-current {
+  color: var(--ink);
+  background: var(--pale);
+  border-color: var(--gold);
+  font-weight: 700;
+}
+
+.demo-status {
+  margin: 0 0 24px;
+  padding: 12px 16px;
+  background: var(--pale);
+  border-left: 4px solid var(--gold);
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.6;
+}
+
+.pdp-copy .demo-status {
+  margin: 24px 0 0;
+}
+
+.ref a {
+  font-size: .72rem;
+  color: var(--dark);
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 0 1px;
+}
+
+.claim-block {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: clamp(20px, 3vw, 30px);
+  margin: 0 0 24px;
+  scroll-margin-top: 96px;
+}
+
+.claim-block h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  margin-bottom: 18px;
+}
+
+.claim-row {
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+
+.claim-row:last-child {
+  padding-bottom: 0;
+}
+
+.claim-label {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.claim-block blockquote {
+  margin: 0 0 12px;
+  padding-left: 14px;
+  border-left: 2px solid var(--gold);
+}
+
+.claim-block blockquote p {
+  margin: 0 0 4px;
+}
+
+.claim-block blockquote footer {
+  color: var(--muted);
+  font-size: .74rem;
+}
+
+.claim-row > p {
+  margin: 0;
+  font-size: .95rem;
+}
+
+@media (max-width: 680px) {
+  .demo-switch {
+    padding: 14px 20px 0;
+    gap: 8px 12px;
+  }
+}

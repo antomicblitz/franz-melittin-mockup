@@ -31,3 +31,14 @@
 **Access note:** The current GitHub Pages site is public because private Pages was not available on the authenticated account. Page metadata and `robots.txt` discourage indexing, but they do not restrict access. The site is an internal concept and must not be published as approved consumer marketing.
 
 **Demonstration voice and invented results:** The story is written as though the in vitro validation package completed successfully and returned favourable results. Those favourable outcomes are shown only as qualitative illustrations invented for internal demonstration. They are not measured SP²TX data, not clinical evidence and not finished-product evidence, and must never be presented as such outside this prototype. The story page carries no numeric experimental results; published study values where cited remain separately attributed to their papers.
+
+## Korean product research and before/after demonstration
+
+The before pages translate marketing language from two Korean store pages. The Korean text was extracted from the Product Details images with macOS Vision OCR (`ko-KR`, `en-US`) and translated into English for the demonstration:
+
+- Mask: https://franzskincare.com/product/%ED%94%84%EB%9E%80%EC%B8%A0-%EB%B4%89%ED%86%A1%EC%8B%A0-%ED%95%84%EC%98%A4%ED%94%84-%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9-60g/1108/ (프란츠 봉톡신 필오프 마스크팩 60g). Detail images: `/web/page/bong2/1.jpg`, `/web/page/bong2/2.gif`, `/web/page/bong2/3.jpg`, `/web/page/bong2/044.gif`, `/web/page/bong2/5.jpg`, `/web/page/bong2/6.gif`, `/web/page/bong2/7.jpg`, `/web/page/bong2/8.jpg`, `/web/page/bong2/9.gif`, `/web/page/bong2/10.jpg`, `/web/page/bong2/11.jpg`.
+- Scalp: https://franzskincare.com/product/%EB%A9%9C%EB%A6%AC%EC%BC%80%EC%96%B4-%EC%8A%A4%EC%B9%BC%ED%94%84-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%95%B0%ED%94%8C-15ml/958/ (멜리케어 스칼프 클리어 앰플 15ml). Detail images: `/web/page/hairampoule/1.jpg`, `/web/page/hairampoule/2.gif`, `/web/page/hairampoule/3.jpg`, `/web/page/hairampoule/4.gif`, `/web/page/hairampoule/5_1.jpg`, `/web/page/hairampoule/6.gif`, `/web/page/hairampoule/7.jpg`.
+
+The official mask pack photograph is staged at `assets/official/peel-off-mask.jpg`, from https://franzskincare.com/web/product/big/202609/e98ad1b7c269f8a484cc285c2a3ae463.jpg . The scalp ampoule reuses the existing official photograph `assets/official/derived/product-scalp.jpg`.
+
+The after pages and `demos/claim-map.html` use hypothetical qualitative outcomes only. They are assumptions for an internal demonstration, not completed studies, not measured SP²TX data and not evidence of finished-product efficacy or safety.

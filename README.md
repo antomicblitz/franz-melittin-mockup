@@ -28,9 +28,17 @@ Every page carries a discreet site-wide notice: "Internal concept · assumes suc
 - `data/evidence.json`: retained metadata for published figures, no longer surfaced in the main story.
 - `SOURCES.md` and `asset-sources.json`: citations, asset provenance and unresolved limitations.
 
+## Before and after demonstration
+
+`demos/` holds an internal, presentation-ready comparison for two products: the Franz Bontoxin™ Peel-Off Mask Pack (60g) and the Meli-Care Scalp Clear Ampoule (15ml). `demos/index.html` links to four switchable pages, one before and one after for each product, plus `demos/claim-map.html`.
+
+The before pages reproduce the current Korean store claims as the store's claims. The after pages rewrite that language around the ingredient research using hypothetical qualitative outcomes only. Superscript markers on the after pages link to the claim map, which records the assumed successful outcome and the boundary behind each statement. Assumed ingredient research is not product evidence: no finished-product efficacy or safety claim is made.
+
+Every demo page carries the exact site-wide notice: "Internal concept · assumes successful experimental outcomes · not approved advertising".
+
 ## Claims and limits
 
-Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. Every favourable outcome in the story is a qualitative illustration invented for internal demonstration. None are measured SP²TX data, clinical evidence or finished-product results, and no numeric efficacy readouts appear. No timelines or pending-result placeholders remain. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store-page claims remain attributed to the Franz US product pages.
+Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. Every favourable outcome in the story is a qualitative illustration invented for internal demonstration. None are measured SP²TX data, clinical evidence or finished-product results, and no numeric efficacy readouts appear. No timelines or pending-result placeholders remain. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store-page claims remain attributed to the Franz US and Korean store product pages.
 
 ## Hosting and access
 
