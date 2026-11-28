@@ -22,3 +22,4 @@
 .sci-ref a:hover{text-decoration:underline}
 .science-evidence-note{margin-top:26px;border-left:3px solid var(--gold);padding:15px 22px;background:#faf9f4}
 .science-evidence-note p{margin:0;font-size:.94rem;line-height:1.6}
+.prod-position{font-size:.92rem;color:#42634a;margin:0 0 10px}
