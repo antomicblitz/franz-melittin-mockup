@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "1.0",
+  "sectionId": "evidence",
+  "generatedOn": "2026-11-28",
+  "provenance": "All numbers and qualifications are transcribed from the F1 verified source notes (.opencode/work/franz-science/f1-sources.md). No interpolated dose points, no invented values, no clinical or finished-product claims.",
+  "sourceRegistry": {
+    "praphawilai2024": {
+      "citation": "Praphawilai et al., 2024, Insects 15(2):109",
+      "pmcid": "PMC10888738",
+      "pmid": "38392528",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10888738/"
+    },
+    "lee2014": {
+      "citation": "Lee et al., 2014, J Invest Dermatol 134(7):1922-1930",
+      "pmid": "24496237",
+      "doi": "10.1038/jid.2014.75",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24496237/"
+    },
+    "sommer2012": {
+      "citation": "Sommer et al., 2012, J Biol Chem 287(28):23678-23689",
+      "pmcid": "PMC3390642",
+      "pmid": "22613720",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3390642/"
+    },
+    "park2008": {
+      "citation": "Park et al., 2008, J Inflamm (Lond) 5:7",
+      "pmcid": "PMC2442592",
+      "pmid": "18507870",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2442592/"
+    }
+  },
+  "figures": [
+    {
+      "id": "nitric-oxide",
+      "htmlId": "ev-fig-no",
+      "title": "Nitric oxide production falls in LPS-stimulated macrophages",
+      "kind": "quantitative",
+      "model": "RAW264.7 mouse macrophages, LPS 1 ug/mL for 30 min, read at 24 h",
+      "treatment": "Synthetic melittin analogues MEL-AM and MEL-AF; MEL-AM sequence GIGAVLKVLTTGLPALISWIKRKRQQG, 26 aa, amphiphilic",
+      "concentration": "2.5-20 ug/mL tested; 2.5-10 ug/mL used as the non-cytotoxic range; chart shows the reported 10 ug/mL point only",
+      "endpoint": "Nitric oxide production by Griess nitrite assay; bars show inhibition relative to LPS control and the callout shows normalized remaining signal of 68.4% of LPS control",
+      "control": "LPS-treated cells were the positive control (100% signal, 0% inhibition reference); untreated cells the negative control (baseline, no numeric value in text)",
+      "source": "Praphawilai et al., 2024, Insects 15(2):109, PMCID PMC10888738, PMID 38392528",
+      "uncertainty": "Mean +/- SD, n=3 independent experiments; chart error bars are the reported SD; intermediate dose values were reported but are not in the text and are not plotted",
+      "values": [
+        {
+          "series": "MEL-AM",
+          "concentrationUgMl": 10,
+          "endpoint": "NO inhibition vs LPS control",
+          "value": 31.65,
+          "unit": "%",
+          "uncertainty": 6.52,
+          "uncertaintyType": "SD"
+        },
+        {
+          "series": "MEL-AF",
+          "concentrationUgMl": 10,
+          "endpoint": "NO inhibition vs LPS control",
+          "value": 61.84,
+          "unit": "%",
+          "uncertainty": 7.11,
+          "uncertaintyType": "SD"
+        },
+        {
+          "series": "MEL-AM",
+          "concentrationUgMl": 10,
+          "endpoint": "remaining NO signal normalized to LPS control",
+          "value": 68.4,
+          "unit": "% of control",
+          "uncertainty": null,
+          "uncertaintyType": null
+        },
+        {
+          "series": "MEL-AF",
+          "concentrationUgMl": null,
+          "endpoint": "IC50",
+          "value": 8.74,
+          "unit": "ug/mL",
+          "uncertainty": 1.12,
+          "uncertaintyType": "reported +/-"
+        }
+      ]
+    },
+    {
+      "id": "gene-expression",
+      "htmlId": "ev-fig-genes",
+      "title": "Inflammatory gene expression at 10 ug/mL",
+      "kind": "quantitative",
+      "model": "RAW264.7 mouse macrophages, LPS 1 ug/mL, 3 h read",
+      "treatment": "Synthetic melittin analogues MEL-AM and MEL-AF",
+      "concentration": "5 and 10 ug/mL examined; chart shows the reported 10 ug/mL values only",
+      "endpoint": "Relative mRNA expression of iNOS, COX-2 and IL-6 by RT-qPCR, normalized to beta-actin",
+      "control": "Beta-actin is the normalization reference; the accessible text does not restate the reference condition, so no value is inferred for it",
+      "source": "Praphawilai et al., 2024, Insects 15(2):109, PMCID PMC10888738, PMID 38392528",
+      "uncertainty": "n=3; each printed value carries a +/- term whose type is not labelled in the accessible text, shown as the reported +/- value",
+      "values": [
+        {
+          "gene": "iNOS",
+          "series": "MEL-AM",
+          "concentrationUgMl": 10,
+          "value": 0.59,
+          "uncertainty": 0.14
+        },
+        {
+          "gene": "iNOS",
+          "series": "MEL-AF",
+          "concentrationUgMl": 10,
+          "value": 0.62,
+          "uncertainty": 0.07
+        },
+        {
+          "gene": "COX-2",
+          "series": "MEL-AM",
+          "concentrationUgMl": 10,
+          "value": 0.36,
+          "uncertainty": 0.11
+        },
+        {
+          "gene": "COX-2",
+          "series": "MEL-AF",
+          "concentrationUgMl": 10,
+          "value": 0.41,
+          "uncertainty": 0.05
+        },
+        {
+          "gene": "IL-6",
+          "series": "MEL-AM",
+          "concentrationUgMl": 10,
+          "value": 0.29,
+          "uncertainty": 0.06
+        },
+        {
+          "gene": "IL-6",
+          "series": "MEL-AF",
+          "concentrationUgMl": 10,
+          "value": 0.24,
+          "uncertainty": 0.08
+        }
+      ]
+    },
+    {
+      "id": "activity-window",
+      "htmlId": "ev-fig-window",
+      "title": "Where reported activity and cytotoxicity sit on the dose axis",
+      "kind": "quantitative",
+      "model": "Vero cells read at 72 h and RAW264.7 macrophages read at 24 h",
+      "treatment": "Synthetic melittin analogues MEL-AM and MEL-AF",
+      "concentration": "Axis 0-20 ug/mL; non-cytotoxic window 2.5-10 ug/mL in RAW264.7; Vero viability significantly reduced above 5 ug/mL at 72 h",
+      "endpoint": "Cell viability by MTT, expressed as CC50 relative to untreated cells",
+      "control": "Untreated-cell viability is the reference for CC50; Vero cells above 5 ug/mL showed significantly reduced viability",
+      "source": "Praphawilai et al., 2024, Insects 15(2):109, PMCID PMC10888738, PMID 38392528",
+      "uncertainty": "Each CC50 carries the reported +/- value; RAW264.7 values 16.69 +/- 0.85 and 17.70 +/- 0.66 ug/mL are listed in that source order as MEL-AM and MEL-AF",
+      "values": [
+        {
+          "model": "Vero",
+          "series": "MEL-AM",
+          "readTime": "72 h",
+          "endpoint": "CC50",
+          "value": 12.05,
+          "unit": "ug/mL",
+          "uncertainty": 0.92
+        },
+        {
+          "model": "Vero",
+          "series": "MEL-AF",
+          "readTime": "72 h",
+          "endpoint": "CC50",
+          "value": 10.50,
+          "unit": "ug/mL",
+          "uncertainty": 0.91
+        },
+        {
+          "model": "RAW264.7",
+          "series": "MEL-AM",
+          "readTime": "24 h",
+          "endpoint": "CC50",
+          "value": 16.69,
+          "unit": "ug/mL",
+          "uncertainty": 0.85
+        },
+        {
+          "model": "RAW264.7",
+          "series": "MEL-AF",
+          "readTime": "24 h",
+          "endpoint": "CC50",
+          "value": 17.70,
+          "unit": "ug/mL",
+          "uncertainty": 0.66
+        }
+      ]
+    }
+  ],
+  "qualitative": [
+    {
+      "id": "lee-2014",
+      "kind": "qualitative",
+      "model": "Human HaCaT keratinocytes stimulated with heat-killed Propionibacterium acnes (Cutibacterium acnes); ICR mice with intradermal live P. acnes 1 x 10^7 CFU",
+      "treatment": "Melittin; exact concentrations not recoverable from accessible text",
+      "concentration": "Mouse inoculum 1 x 10^7 CFU; melittin dose not recoverable",
+      "endpoint": "Cytokine expression and TLR2 in cells; ear erythema, swelling and granulomatous response at 24 h",
+      "control": "Bacteria-stimulated and melittin-treated comparisons as described by the authors; exact control conditions in the paper",
+      "source": "Lee et al., 2014, J Invest Dermatol 134(7):1922-1930, PMID 24496237, doi 10.1038/jid.2014.75",
+      "uncertainty": "Subscription-only full text; no exact cytokine concentrations, error bars or n recovered; not evidence of antibacterial action",
+      "figures": false
+    },
+    {
+      "id": "sommer-2012",
+      "kind": "qualitative",
+      "model": "Human HaCaT keratinocytes; scratch-wound migration assay with hydroxyurea 2 mM",
+      "treatment": "Fmoc-synthesized melittin, 0.5 uM; cells tolerated up to 1 uM for 30 min",
+      "concentration": "Melittin 0.5 uM; EGF 4 nM; TAPI-0 10 uM; marimastat 10 uM; cetuximab 10 ug/mL",
+      "endpoint": "Proliferation at 24 h after 48 h starvation; migration at 24 h; ERK1/2 phosphorylation and pathway markers",
+      "control": "EGF 4 nM positive control for proliferation; TAPI-0, marimastat and cetuximab as mechanistic inhibitors",
+      "source": "Sommer et al., 2012, J Biol Chem 287(28):23678-23689, PMCID PMC3390642, PMID 22613720",
+      "uncertainty": "Densitometry values are in figure images and not recoverable as trustworthy numbers; no percentages reported",
+      "figures": false
+    },
+    {
+      "id": "park-2008",
+      "kind": "qualitative",
+      "model": "RAW264.7 mouse macrophages, THP-1 human monocytic cells and rheumatoid-arthritis synoviocytes; LPS 1 ug/mL and SNP 200 uM stimuli",
+      "treatment": "Melittin with SP600125 10-50 uM to probe JNK involvement",
+      "concentration": "Discrepant: abstract states melittin 0.5-5 ug/mL, figure legends state melittin 5 or 10 ug/mL and bee venom 0.5-5 ug/mL",
+      "endpoint": "JNK activation, NF-kB p50/p65 nuclear translocation, IkBalpha release, iNOS and COX-2 expression, NO and PGE2 production",
+      "control": "Stimulated cells compared with melittin treatment; SP600125 as pathway-inhibition control",
+      "source": "Park et al., 2008, J Inflamm (Lond) 5:7, PMCID PMC2442592, PMID 18507870",
+      "uncertainty": "Dose discrepancy flagged; pathway reported qualitatively; no single dose or numeric value asserted",
+      "figures": false
+    }
+  ],
+  "boundary": {
+    "classification": "Independent published research",
+    "notSptxData": true,
+    "notClinicalEvidence": true,
+    "notFinishedProductTest": true,
+    "statement": "These are independent published studies in cell and animal models. They are not SP2TX results, not clinical evidence and not tests of any Franz product. SP2TX objectives are reported separately."
+  }
+}
