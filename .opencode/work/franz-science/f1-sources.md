@@ -47,9 +47,12 @@ read through NCBI E-utilities and full texts through PMC. Europe PMC metadata co
   2014 and Sommer 2012.
 
 ### Praphawilai et al. 2024, Insects 15(2):109, PMCID PMC10888738, PMID 38392528
-- Open-access full text. Synthetic MEL-AM sequence GIGAVLKVLTTGLPALISWIKRKRQQG, 26 aa;
-  hydrophobic N-terminal region (residues 1-20), positively charged C-terminal region
-  (residues 21-26). Amphiphilic. Concentration-dependent membrane activity.
+- Open-access full text. The paper prints MEL-AM as `GIGAVLKVLTTGLPALISWIKRKRQQG`, but that
+  string has 27 characters while the paper calls melittin a 26-residue peptide. The canonical
+  26-residue sequence `GIGAVLKVLTTGLPALISWIKRKRQQ` matches the paper's stated regions
+  (hydrophobic residues 1-20, positively charged residues 21-26) and is what the page renders.
+  Record this transcription discrepancy as an unresolved source limitation. Amphiphilic;
+  concentration-dependent membrane activity.
 - NO assay: RAW264.7 mouse macrophages, LPS 1 ug/mL for 30 min, melittin 2.5-20 ug/mL tested,
   non-cytotoxic 2.5-10 ug/mL used, 24 h, Griess/nitrite, mean +/- SD, n=3 independent
   experiments. LPS-treated cells were the positive control; untreated cells the negative control.
