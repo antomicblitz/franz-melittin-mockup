@@ -342,39 +342,27 @@
     "status": "Qualitative illustrations of hypothetical favourable findings for internal demonstration only. Not measured SP2TX data.",
     "framing": "No numeric experimental results are presented."
   },
-  "story_videos": [
+  "story_diagrams": [
     {
-      "file": "assets/generated/story-skin.mp4",
+      "file": "assets/generated/diagrams/skin-problem.jpg",
       "used_on": "science.html (skin problem)",
-      "poster": "assets/generated/derived/story-skin-poster.jpg",
-      "prompt": "Concept 3D cross-section: red activity building under the surface around one pore.. No text, no labels, no numbers, no people, no organisms.",
-      "seed": 0,
-      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD still, then MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
-      "format": "H.264 MP4, 1344x768, 24fps, 124 frames, 5 s",
-      "note": "AI-generated concept illustration of a mechanism, not microscopy, a measurement, clinical evidence or a finished-product result. Label shown on the page in plain HTML. Red activity gently pulses beneath the surface. Plays as a muted loop; reduced-motion visitors see a static poster.",
-      "first_frame": "assets/generated/derived/story-skin-source.png"
+      "prompt": "Flat vector scientific cross-section of skin with layered epidermis and dermis, a hair follicle and hair shaft, a sebaceous gland attached to the follicle, pale sebum in the follicle canal, rod-shaped bacteria near the sebum and a red inflamed zone around the follicle with a small bump at the surface. No text or labels.",
+      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD image generation) on the antonios-beast RTX 4090.",
+      "note": "AI-generated educational illustration. Anatomically and conceptually accurate, but still an illustrative concept, not microscopy, a measurement, clinical evidence or a finished-product result. Plain-language labels are overlaid in HTML, not generated into the image. The generated square canvas was cropped to the artwork and saved as JPEG."
     },
     {
-      "file": "assets/generated/story-calming.mp4",
+      "file": "assets/generated/diagrams/calming.jpg",
       "used_on": "science.html (calming properties)",
-      "poster": "assets/generated/derived/story-calming-poster.jpg",
-      "prompt": "Concept 3D cross-section: the warm glow easing into a calm pale surface.. No text, no labels, no numbers, no people, no organisms.",
-      "seed": 0,
-      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD still, then MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
-      "format": "H.264 MP4, 1344x768, 24fps, 124 frames, 5 s",
-      "note": "AI-generated concept illustration of a mechanism, not microscopy, a measurement, clinical evidence or a finished-product result. Label shown on the page in plain HTML. The warm glow slowly fades into calm. Plays as a muted loop; reduced-motion visitors see a static poster.",
-      "first_frame": "assets/generated/derived/story-calming-source.png"
+      "prompt": "Two side-by-side cross-sections of the same hair follicle: one with many red inflammatory marks around it, one with only a few. Identical framing and palette. No text or labels.",
+      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD image generation) on the antonios-beast RTX 4090.",
+      "note": "AI-generated educational illustration. Anatomically and conceptually accurate, but still an illustrative concept, not microscopy, a measurement, clinical evidence or a finished-product result. Plain-language labels are overlaid in HTML, not generated into the image. The generated square canvas was cropped to the artwork and saved as JPEG."
     },
     {
-      "file": "assets/generated/story-recovery.mp4",
+      "file": "assets/generated/diagrams/recovery.jpg",
       "used_on": "science.html (skin recovery)",
-      "poster": "assets/generated/derived/story-recovery-poster.jpg",
-      "prompt": "Continuation of the same cross-section: the pale surface covers the red area until skin looks even.. No text, no labels, no numbers, no people, no organisms.",
-      "seed": 0,
-      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD still, then MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
-      "format": "H.264 MP4, 1344x768, 24fps, 124 frames, 5 s",
-      "note": "AI-generated concept illustration of a mechanism, not microscopy, a measurement, clinical evidence or a finished-product result. Label shown on the page in plain HTML. The pale surface spreads over the redness and settles. Plays as a muted loop; reduced-motion visitors see a static poster.",
-      "first_frame": "assets/generated/derived/story-recovery-source.png"
+      "prompt": "Top-down view of a mosaic of skin cells: one panel with a narrow open gap and arrows showing cells moving inward, beside a panel with the gap closed and a continuous even cell layer. No text or labels.",
+      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD image generation) on the antonios-beast RTX 4090.",
+      "note": "AI-generated educational illustration. Anatomically and conceptually accurate, but still an illustrative concept, not microscopy, a measurement, clinical evidence or a finished-product result. Plain-language labels are overlaid in HTML, not generated into the image. The generated square canvas was cropped to the artwork and saved as JPEG."
     }
   ]
 }

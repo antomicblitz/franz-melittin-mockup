@@ -21,7 +21,7 @@ The science page is built around six concise sections: a hero introducing melitt
 Every page carries a discreet site-wide notice: "Internal concept · assumes successful experimental outcomes · not approved advertising".
 
 - `index.html`: discover page with an official Franz toner photograph in the Meet melittin feature.
-- `science.html`: the six-section ingredient story, with the generated hero video and three generated looping clips showing one simple mechanism, labelled Irritation, Calm and Renewed in plain HTML. Reduced-motion visitors see static poster frames.
+- `science.html`: the six-section ingredient story, with the generated hero video and three generated scientific diagrams showing the skin cross-section, fewer inflammatory marks and cells closing a gap. Plain-language labels are overlaid in HTML.
 - `sources.html`: optional home for references and caveats, linked from every footer.
 - `collection.html` and `products/`: official Franz product photography and simple benefit lines that link back to the story.
 - `partials/` and `assets/css/franz-*.css`, `assets/js/franz-*.js`: reusable visual components. No framework.
