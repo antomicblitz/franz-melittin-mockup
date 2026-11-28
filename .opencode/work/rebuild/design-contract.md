@@ -14,14 +14,24 @@ consumer-facing product listings. Both products share the storefront shell in
   weaken an existing claim.
 - Do not invent measured experimental results. Do not imply a formulation change.
   Do not say an ingredient-level experiment proves a finished-product benefit.
-- The AFTER change is confined to melittin ingredient marketing: replace or
-  recreate the melittin graphics and their short copy only. Everything else stays
-  identical to BEFORE.
-- Discreet superscript markers link to `claim-map.html` anchors: `[R1]` purity and
-  precision manufacturing, `[R2]` HaCaT recovery-related activity, `[R3]` RAW264.7
-  inflammatory-activity effects, `[R4]` material characterization. Markers appear
-  on the AFTER pages only, never more than once per claim, with no caveat prose on
-  the listing.
+- Use the strongest defensible ingredient language after successful experiments:
+  "High-purity, precisely synthesized melittin", "Melittin with demonstrated
+  anti-inflammatory activity", "Skin-cell compatibility demonstrated in vitro",
+  and "Supports skin-cell recovery in vitro". Avoid hedges such as "studied for",
+  "potential benefits", "research suggests", "promising support", "made with
+  intention", and "we follow its character in the lab". Soothing, calming, skin
+  comfort and visible-redness reduction are cosmetic appearance language only.
+  Every such claim stays ingredient-level and in vitro; no in vitro result is
+  transferred to the finished formula.
+- The substantive AFTER change is confined to melittin ingredient marketing:
+  replace or recreate the melittin graphics and their short copy. The BEFORE pages
+  remain the untouched source reference. The AFTER pages may also correct visible
+  source-label, source-crop or related-product defects that carry no product claim.
+- Discreet superscript markers link to `claim-map.html` anchors: `[R1]` high-purity
+  synthesis, `[R2]` skin-cell compatibility and recovery support in vitro, `[R3]`
+  demonstrated anti-inflammatory activity, `[R4]` material characterization.
+  Markers appear on the AFTER pages only, each resolving to its claim-map anchor,
+  with no caveat prose on the listing.
 - Exactly one internal-demonstration notice per page, from the shared shell:
   `Internal concept · assumes successful experimental outcomes · not approved advertising`
 - The two products stay distinct: mask = premium peach/coral facial care;
@@ -207,15 +217,15 @@ Full mask INCI (paste as one paragraph):
 ### Mask AFTER deltas only
 
 - Section 3 hero: add a short subline under the title:
-  `Now with a more precisely made melittin.` Ingredient research marker [R1] after `melittin`.
+  `High-purity, precisely synthesized melittin.` Ingredient research marker [R1] after `melittin`.
 - Section 7: keep all three cards. Change only the Melittin card body to:
-  `Our proprietary peptide, made to a tightly defined purity profile. In cell studies it showed promising support for skin-cell recovery and a calmer response to irritation.` Add [R1][R2][R3] at the end of that sentence.
+  `High-purity, precisely synthesized melittin with demonstrated anti-inflammatory activity. Skin-cell compatibility and recovery support demonstrated in vitro.` Add [R1][R2][R3] at the end.
 - Replace section 8 entirely with a new melittin graphics panel, same position and size, still using mask-gold-bubble.jpg:
   overline `Attentive to the skin's own strength`
   `FRANZ proprietary ingredient`
-  `Melittin, made with intention.` (highlighted headline)
-  body `A bee-venom-derived peptide, refined for purity and precision. We follow its character in the lab: how it behaves with skin cells, and how it settles the signals that make skin look stressed.` Then a compact three-item row, each a short phrase rather than a caveat:
-  `Defined purity` [R1] · `Skin-cell recovery research` [R2] · `Calmer inflammatory response` [R3]
+  `Melittin with demonstrated anti-inflammatory activity.` (highlighted headline)
+  body `High-purity, precisely synthesized melittin. Skin-cell compatibility demonstrated in vitro, with support for skin-cell recovery in the functional experiments.` Then a compact three-item row:
+  `High-purity synthesis` [R1] · `Skin-cell compatibility in vitro` [R2] · `Anti-inflammatory activity demonstrated` [R3]
   Keep the footnote style small, no repeated disclaimers.
 - Section 9: in the liposome headline, replace `1,600×` with the same copy; add one marker [R4] after `liposomes` in the headline only. Nothing else changes.
 - Do not add markers to sections 1, 2, 4, 5, 6, 10, 11, 12, 13, 14.
@@ -361,20 +371,31 @@ Full scalp INCI:
 ### Scalp AFTER deltas only
 
 - Section 1 hero: add one short line under the hashtags:
-  `Now with a more precisely made melittin.` marker [R1] after `melittin`.
+  `High-purity, precisely synthesized melittin.` marker [R1] after `melittin`.
 - Section 7: keep the existing sebum copy, high-purity line and human-use chart untouched. Change only the melittin explanatory sentence to:
-  `Melittin* is refined for purity and precision. Our in vitro programme follows how it settles exaggerated inflammatory signals and how it behaves with skin cells, so we can speak about scalp comfort with greater confidence.` Add [R1][R2][R3] at the end. Keep the `*Ingredient characteristics only.` footnote unchanged.
+  `High-purity, precisely synthesized melittin with demonstrated anti-inflammatory activity. Skin-cell compatibility and recovery support demonstrated in vitro, supporting a calmer, more comfortable scalp appearance.` Add [R1][R2][R3] at the end. Keep the `*Ingredient characteristics only.` footnote unchanged.
 - Replace the `Melittin's scalp-purifying power*` graphic in section 8 with a new panel in the same position, using scalp-hair-shaft.jpg:
-  headline `Purified with intention.`
-  body `A more precisely made melittin, followed closely from raw character to finished peptide.* We look at purity, at how skin cells respond, and at how it settles inflammatory signals.` Add [R1][R2][R3][R4] after the sentence.
-  small row `Defined purity` `Skin-cell recovery research` `Calmer inflammatory response`
+  headline `Melittin with demonstrated anti-inflammatory activity.`
+  body `High-purity, precisely synthesized melittin. Skin-cell compatibility demonstrated in vitro; functional experiments support skin-cell recovery.` Add [R1][R2][R3][R4] after the sentence.
+  small row `High-purity synthesis` `Skin-cell compatibility in vitro` `Anti-inflammatory activity demonstrated`
   Keep the existing 90.6% / 96.2% chart and its internal-test footnote as they are.
 - Do not add markers to sections 2, 3, 4, 5, 6, 9, 10, 11, 12, 13.
+
+AFTER source corrections (no product-claim change): the AFTER one-use result
+cards use `Dead skin cell removal` and `Pore improvement` to match the source
+Korean labels, with the numeric values and footnotes unchanged. The AFTER scalp
+listing uses `scalp-product.jpg` as the main gallery image (the clean Korean
+bottle photograph), `scalp-application.jpg` as the third gallery thumbnail
+(instead of the caption-bearing hand crop), and `peel-off-mask.jpg` on the
+related Vong-TXN card. The related links on the AFTER page point to the AFTER
+listings.
 
 ## Claim map reference page
 
 `demos/claim-map.html` stays a separate reference page. It holds the detailed
-claim-to-outcome mapping for R1–R4, states that the outcomes are assumptions for
-an internal demonstration, and links back to the two AFTER listings. It must not
-be linked as a tab or navigation item from the product listing body other than
-through the discreet superscript markers.
+claim-to-outcome mapping for R1–R4, states that the ingredient properties are
+assumed successful in vitro properties for an internal demonstration, not
+finished-product benefits or therapeutic claims, and that no in vitro result is
+transferred to the finished formula. It links back to the two AFTER listings. It
+must not be linked as a tab or navigation item from the product listing body
+other than through the discreet superscript markers.
