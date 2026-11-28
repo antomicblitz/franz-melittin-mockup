@@ -1,6 +1,6 @@
 {
   "source": "FRANZ Skincare USA public storefront",
-  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only. AI-generated concept renders live under assets/generated/derived and are labelled as generated wherever they appear.",
+  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only. AI-generated concept renders live under assets/generated/derived; their provenance and seeds are recorded here and in SOURCES.md.",
   "direct_urls": [
     {
       "name": "toner",
@@ -129,6 +129,60 @@
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-pdp-scalp.png",
       "seed": 41003,
       "note": "AI concept rendering. The ampoule shown is not the actual Meli-Care Scalp Clear pack."
+    },
+    {
+      "file": "assets/generated/derived/story-origin.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-story-origin.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-story-origin.png",
+      "seed": 62001,
+      "note": "AI editorial photograph of a honeybee on a pale flower. Not official Franz photography or experimental imagery."
+    },
+    {
+      "file": "assets/generated/derived/story-production.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-story-production.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-story-production.png",
+      "seed": 62002,
+      "note": "AI editorial still life of an unlabeled glass vial and pipette. Not laboratory data or an actual Franz SKU."
+    },
+    {
+      "file": "assets/generated/derived/story-evidence.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-story-evidence.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-story-evidence.png",
+      "seed": 62003,
+      "note": "AI editorial still life of a glass dish and pipette. Not microscopy, laboratory data or experimental results."
+    },
+    {
+      "file": "assets/generated/derived/study-quality.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-study-quality.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-study-quality.png",
+      "seed": 63001,
+      "note": "AI editorial photograph of three unlabeled glass vials. Not the pack of any Franz SKU and not assay data."
+    },
+    {
+      "file": "assets/generated/derived/study-skin.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-study-skin.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-study-skin.png",
+      "seed": 63002,
+      "note": "AI editorial still life of a glass dish with a pale gel surface. Not a cell image, microscopy or assay data."
+    },
+    {
+      "file": "assets/generated/derived/study-response.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "source_png": "/home/antonio/gen-images/sp2tx-study-response.png",
+      "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-study-response.png",
+      "seed": 63003,
+      "note": "AI editorial still life of a sphere and droplets on a dish. Not a cell model, microscopy or assay data."
     }
   ]
 }
