@@ -187,38 +187,38 @@
     {
       "file": "assets/generated/derived/skin-problem.jpg",
       "used_on": "science.html",
-      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD, cfg 5.0, 30 steps) on the antonios-beast RTX 4090.",
       "source_png": "/home/antonio/gen-images/sp2tx-skin-problem.png",
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-skin-problem.png",
-      "seed": 71001,
-      "note": "Stylized 3D illustration of a skin cross-section with a follicle, sebaceous gland and immune cells, used for the blemish-problem section. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+      "seed": 72001,
+      "note": "Stylized 3D illustration of a skin cross-section with a follicle, sebaceous gland and immune cells, used for the blemish-problem section. Clean diagrammatic conceptual illustration, not microscopy, laboratory data or experimental imagery."
     },
     {
       "file": "assets/generated/derived/mechanism-inflammation.jpg",
       "used_on": "science.html",
-      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD, cfg 5.0, 30 steps) on the antonios-beast RTX 4090.",
       "source_png": "/home/antonio/gen-images/sp2tx-mechanism-inflammation.png",
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-mechanism-inflammation.png",
-      "seed": 71008,
-      "note": "Stylized 3D illustration of an immune cell and glowing inflammatory signalling particles, used for the inflammation mechanism. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+      "seed": 72002,
+      "note": "Stylized 3D illustration of an immune cell and glowing inflammatory signalling particles, used for the inflammation mechanism. Clean diagrammatic conceptual illustration, not microscopy, laboratory data or experimental imagery."
     },
     {
       "file": "assets/generated/derived/mechanism-keratinocytes.jpg",
       "used_on": "science.html",
-      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD, cfg 5.0, 30 steps) on the antonios-beast RTX 4090.",
       "source_png": "/home/antonio/gen-images/sp2tx-mechanism-keratinocytes.png",
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-mechanism-keratinocytes.png",
-      "seed": 71003,
-      "note": "Stylized 3D illustration of human keratinocyte skin cells, used for the skin-cell behaviour mechanism. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+      "seed": 72003,
+      "note": "Stylized 3D illustration of human keratinocyte skin cells, used for the skin-cell behaviour mechanism. Clean diagrammatic conceptual illustration, not microscopy, laboratory data or experimental imagery."
     },
     {
       "file": "assets/generated/derived/peptide-structure.jpg",
       "used_on": "science.html",
-      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD, cfg 5.0, 30 steps) on the antonios-beast RTX 4090.",
       "source_png": "/home/antonio/gen-images/sp2tx-peptide-structure.png",
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-peptide-structure.png",
-      "seed": 71009,
-      "note": "Stylized molecular render of a single helical peptide chain, used for the defined-molecule and research-leadership sections. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+      "seed": 72004,
+      "note": "Stylized molecular render of a single helical peptide chain, used for the defined-molecule and research-leadership sections. Clean diagrammatic conceptual illustration, not microscopy, laboratory data or experimental imagery."
     },
     {
       "file": "assets/generated/derived/biotech-synthesis.jpg",
@@ -232,11 +232,11 @@
     {
       "file": "assets/generated/derived/research-cells.jpg",
       "used_on": "science.html",
-      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD) on the antonios-beast RTX 4090.",
+      "origin": "Generated for this prototype by the video-gen MCP (image_generate, ComfyUI Chroma1-HD, cfg 5.0, 30 steps) on the antonios-beast RTX 4090.",
       "source_png": "/home/antonio/gen-images/sp2tx-research-cells.png",
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-research-cells.png",
-      "seed": 71007,
-      "note": "Stylized laboratory scene with a multiwell cell culture plate, used for the SP2TX programme section. Stylized conceptual render, not microscopy, laboratory data or experimental imagery."
+      "seed": 72005,
+      "note": "Stylized laboratory scene with a multiwell cell culture plate, used for the SP2TX programme section. Clean diagrammatic conceptual illustration, not microscopy, laboratory data or experimental imagery."
     }
   ],
   "video": {
