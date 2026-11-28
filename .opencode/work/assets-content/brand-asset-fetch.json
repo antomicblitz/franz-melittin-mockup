@@ -1,0 +1,50 @@
+{
+  "logo": {
+    "file": "assets/official/logo.png",
+    "source": "https://franzskincareusa.com/cdn/shop/files/Logo_text_nbg.png?v=1705629564&width=600",
+    "bytes": 12316,
+    "content_type": "image/png"
+  },
+  "brand-hero": {
+    "file": "assets/official/brand-hero.jpg",
+    "source": "https://franzskincareusa.com/cdn/shop/files/brand1.jpg?v=1779090409&width=1600",
+    "bytes": 154885,
+    "content_type": "image/jpeg"
+  },
+  "ingredient-meli": {
+    "file": "assets/official/ingredient-meli.jpg",
+    "source": "https://franzskincareusa.com/cdn/shop/files/meli.jpg?v=1779172751&width=1200",
+    "bytes": 127628,
+    "content_type": "image/jpeg"
+  },
+  "ingredient-peptide": {
+    "file": "assets/official/ingredient-peptide.jpg",
+    "source": "https://franzskincareusa.com/cdn/shop/files/peptide.jpg?v=1779080488&width=1200",
+    "bytes": 142975,
+    "content_type": "image/jpeg"
+  },
+  "ingredient-melitin-card": {
+    "file": "assets/official/ingredient-melitin-card.png",
+    "source": "https://franzskincareusa.com/cdn/shop/files/img_ingredient3.png?v=1778579374&width=670",
+    "bytes": 582254,
+    "content_type": "image/png"
+  },
+  "delivery": {
+    "file": "assets/official/delivery.jpg",
+    "source": "https://franzskincareusa.com/cdn/shop/files/brand21.jpg?v=1779090736&width=1200",
+    "bytes": 117209,
+    "content_type": "image/jpeg"
+  },
+  "delivery-skin": {
+    "file": "assets/official/delivery-skin.png",
+    "source": "https://franzskincareusa.com/cdn/shop/files/skin_02.png?v=1778583115&width=1200",
+    "bytes": 392036,
+    "content_type": "image/png"
+  },
+  "delivery-liquid": {
+    "file": "assets/official/delivery-liquid.png",
+    "source": "https://franzskincareusa.com/cdn/shop/files/liquid_01.png?v=1778583745&width=1200",
+    "bytes": 594113,
+    "content_type": "image/png"
+  }
+}
