@@ -9,9 +9,9 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* Simplified ingredient story visuals */
 .sciencehero h1 span{display:block;max-width:18ch;font-size:clamp(1.35rem,2.7vw,2.7rem);line-height:1.2;letter-spacing:-.02em;margin-top:16px}
-.story-video{position:relative;margin:0;max-width:860px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--pale)}
-.story-video video{display:block;width:100%;aspect-ratio:1344/768;object-fit:cover}
-.story-video figcaption{position:absolute;left:18px;bottom:18px;padding:7px 13px;border-radius:4px;background:rgba(255,255,255,.88);color:var(--ink);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.story-diagram{position:relative;margin:0;max-width:720px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.story-diagram img{display:block;width:100%;height:auto;background:#fff}
+.story-diagram figcaption{position:absolute;left:18px;bottom:18px;padding:7px 13px;border-radius:4px;background:rgba(255,255,255,.9);color:var(--ink);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .quality-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .quality-card{margin:0;background:var(--pale);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .quality-card img{aspect-ratio:16/11;object-fit:cover}
