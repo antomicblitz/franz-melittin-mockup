@@ -23,3 +23,12 @@
 .science-evidence-note{margin-top:26px;border-left:3px solid var(--gold);padding:15px 22px;background:#faf9f4}
 .science-evidence-note p{margin:0;font-size:.94rem;line-height:1.6}
 .prod-position{font-size:.92rem;color:#42634a;margin:0 0 10px}
+.science-model{font-size:.82rem;color:#637768;max-width:660px;margin:10px 0 0;line-height:1.5}
+.science-sources{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.science-sources .eyebrow{margin-bottom:10px}
+.source-list{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}
+.source-list p{font-size:.78rem;line-height:1.5;margin:0;color:#526656}
+.source-list b{color:#35523c}
+.source-list a{color:#36573d;border-bottom:1px solid #cbd8ca}
+.source-list a:hover{color:#213b2b}
+@media(max-width:680px){.source-list{grid-template-columns:1fr}}
