@@ -1,0 +1,35 @@
+{
+  "source": "FRANZ Skincare USA public storefront",
+  "status": "Direct downloads unavailable in build runtime. Local SVG art used.",
+  "direct_urls": [
+    {
+      "name": "toner",
+      "url": "https://franzskincareusa.com/cdn/shop/files/250627-THMBMobile1.jpg?v=1755506794"
+    },
+    {
+      "name": "toner-detail-1",
+      "url": "https://franzskincareusa.com/cdn/shop/files/MELI-CICA_TONER1.jpg?v=1755434583&width=2000"
+    },
+    {
+      "name": "toner-detail-2",
+      "url": "https://franzskincareusa.com/cdn/shop/files/MELI-CICA_TONER2.jpg?v=1755434670&width=2000"
+    }
+  ],
+  "products": [
+    {
+      "image": "toner",
+      "page": "https://franzskincareusa.com/products/meli-cica-trouble-control-toner-150ml",
+      "shopify_json": "https://franzskincareusa.com/products/meli-cica-trouble-control-toner-150ml.js"
+    },
+    {
+      "image": "patch",
+      "page": "https://franzskincareusa.com/collections/shop-all/products/early-spot-patch",
+      "shopify_json": "https://franzskincareusa.com/products/early-spot-patch.js"
+    },
+    {
+      "image": "scalp",
+      "page": "https://franzskincareusa.com/collections/all/products/meli-care-scalp-clear-ampoule-15ml",
+      "shopify_json": "https://franzskincareusa.com/products/meli-care-scalp-clear-ampoule-15ml.js"
+    }
+  ]
+}

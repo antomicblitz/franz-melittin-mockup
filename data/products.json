@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "meli-cica-trouble-control-toner-150ml",
+    "name": "Meli-Cica Trouble Control Toner",
+    "size": "150 mL",
+    "tag": "Daily care",
+    "image": "toner",
+    "lead": "A lightweight foam-to-liquid toner for a balanced-looking skincare routine.",
+    "ingredients": "Melittin (listed at 30 ppm), Franz AC Complex, passion fruit tree extract and niacinamide.",
+    "source": "https://franzskincareusa.com/products/meli-cica-trouble-control-toner-150ml",
+    "use": "Apply after cleansing and allow the toner to absorb before the next step of your routine.",
+    "claim": "The current product page lists bee-derived melittin. Verify the actual formulation and synthetic ingredient equivalence before revising its sourcing language."
+  },
+  {
+    "slug": "early-spot-patch",
+    "name": "Early Spot Patch",
+    "size": "72 patches",
+    "tag": "Targeted care",
+    "image": "patch",
+    "lead": "An ultra-thin, discreet spot patch designed to fit into everyday skincare.",
+    "ingredients": "Cica (Centella asiatica), S-melittin and alloferon are listed on the current product page.",
+    "source": "https://franzskincareusa.com/collections/shop-all/products/early-spot-patch",
+    "use": "Follow the original package instructions for application and removal.",
+    "claim": "The product listing names S-melittin. Confirm ingredient identity, dose, compatibility and any finished-product evidence before extending the laboratory story to the patch."
+  },
+  {
+    "slug": "meli-care-scalp-clear-ampoule-15ml",
+    "name": "Meli-Care Scalp Clear Ampoule",
+    "size": "15 mL",
+    "tag": "Scalp care",
+    "image": "scalp",
+    "lead": "A lightweight, leave-on ampoule designed for scalp care.",
+    "ingredients": "Melittin (listed at 30 ppm), Cica complex, caffeine and other conditioning ingredients.",
+    "source": "https://franzskincareusa.com/collections/all/products/meli-care-scalp-clear-ampoule-15ml",
+    "use": "Apply to the scalp following the original package directions.",
+    "claim": "An additional portfolio example. The present HaCaT and RAW264.7 studies do not establish scalp-specific benefits, hair-growth efficacy or antibacterial performance."
+  }
+]

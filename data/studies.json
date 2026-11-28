@@ -1,0 +1,32 @@
+[
+  {
+    "id": "quality",
+    "label": "01 / Material quality",
+    "title": "Know the ingredient.",
+    "model": "Physicochemical characterization",
+    "text": "The first step is to characterize synthetic melittin before interpreting biological activity. Compare TFA and acetate forms, assess purity, residual solvents, solubility and pH, and compare HPLC peak patterns with purified bee venom.",
+    "timeline": "Expected initial data: December 2026, week 1",
+    "status": "Results pending",
+    "gate": "Programme targets include purity ≥99.8%, DMF/TFA not detected, and ACN ≤410 ppm. Targets are not measurements."
+  },
+  {
+    "id": "skin",
+    "label": "02 / Skin cells",
+    "title": "Study the skin response.",
+    "model": "HaCaT keratinocyte model",
+    "text": "The programme compares synthetic melittin TFA and acetate in a skin-cell model. It examines cytotoxicity and whether proliferation remains unimpaired as a first screen for skin-recovery research.",
+    "timeline": "Expected initial data: December 2026, week 4",
+    "status": "Results pending",
+    "gate": "The proposal sets viability >90% and cytotoxicity <10% as initial screening criteria; no results are asserted."
+  },
+  {
+    "id": "inflammation",
+    "label": "03 / Cellular response",
+    "title": "Explore inflammatory activity.",
+    "model": "RAW264.7 cell model",
+    "text": "The programme compares synthetic melittin acetate with Essential BV and Safe BV in a cellular inflammatory model. The aim is to test activity at an acceptable exposure.",
+    "timeline": "Expected initial data: January 2027, week 4",
+    "status": "Results pending",
+    "gate": "The proposed functional gate is activity at least comparable to purified bee venom, subject to the viability/cytotoxicity screen."
+  }
+]
