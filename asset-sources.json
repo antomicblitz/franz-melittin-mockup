@@ -36,8 +36,9 @@
         "/web/page/bong2/10.jpg",
         "/web/page/bong2/11.jpg"
       ],
-      "ocr_method": "macOS Vision OCR (ko-KR, en-US) on the Korean Product Details images; translated into English for demos/peel-off-mask-before.html",
-      "used_for": "demos/peel-off-mask-before.html store claims and ingredient-language comparison; science.html featured product card"
+      "ocr_method": "macOS Vision OCR (ko-KR, en-US) on the Korean Product Details images; translated into English for the recreated peel-off mask listing",
+      "used_for": "demos/peel-off-mask-before.html and demos/peel-off-mask-after.html recreated listing; photographic crops staged under assets/official/korean/; science.html featured product card",
+      "crop_directory": "assets/official/korean/ (mask-hero, mask-jaw, mask-brush, mask-gold-bubble, mask-sphere, mask-liposomes, mask-clinical-*)"
     },
     {
       "product": "멜리케어 스칼프 클리어 앰플 15ml (Meli-Care Scalp Clear Ampoule, 15ml)",
@@ -51,8 +52,9 @@
         "/web/page/hairampoule/6.gif",
         "/web/page/hairampoule/7.jpg"
       ],
-      "ocr_method": "macOS Vision OCR (ko-KR, en-US) on the Korean Product Details images; translated into English for demos/scalp-ampoule-before.html",
-      "used_for": "demos/scalp-ampoule-before.html store claims and ingredient-language comparison; science.html featured product card"
+      "ocr_method": "macOS Vision OCR (ko-KR, en-US) on the Korean Product Details images; translated into English for the recreated scalp ampoule listing",
+      "used_for": "demos/scalp-ampoule-before.html and demos/scalp-ampoule-after.html recreated listing; photographic crops staged under assets/official/korean/; science.html featured product card",
+      "crop_directory": "assets/official/korean/ (scalp-product, scalp-problems, scalp-hairline, scalp-hair-test, scalp-coffee, scalp-oil, scalp-dropper, scalp-hair-shaft, scalp-hand, scalp-application)"
     }
   ],
   "products": [

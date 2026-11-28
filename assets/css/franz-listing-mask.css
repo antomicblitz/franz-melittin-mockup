@@ -1,0 +1,215 @@
+/* Vong-TXN Wrapping Mask listing artwork. Loaded after franz-listing-base.css. */
+
+body.sf-page {
+  --accent: #c9674f;
+  --coral-dark: #9e4a37;
+  --product-tint: #fae6dc;
+  --peach-bg: #fff8f4;
+  --peach-soft: #f8ded0;
+  --peach-line: #eed3c6;
+  --ink: #2b211e;
+  --muted: #6f615b;
+  --sage: #e8eee6;
+}
+
+.sf-page a { text-decoration: none; }
+.sf-page a:hover { text-decoration: underline; }
+.sf-page .sf-buy h1 { font-size: clamp(24px, 2.5vw, 31px); }
+.sf-rating a { text-decoration: underline; text-underline-offset: 3px; }
+.sf-price .sf-size { font-size: 13px; font-weight: 400; color: var(--sf-muted); }
+
+/* Detail rail typography */
+.detail section { padding: 56px 42px; }
+.detail h2 { font-size: clamp(22px, 3vw, 30px); line-height: 1.25; letter-spacing: -.01em; margin: 0 0 12px; }
+.detail h3 { font-size: 15px; margin: 0 0 8px; }
+.detail p { margin: 0 0 10px; }
+.detail .m-overline,
+.detail .m-eyebrow {
+  font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
+  font-weight: 700; color: var(--accent); margin: 0 0 10px;
+}
+.detail .m-sub { font-size: 13px; color: var(--muted); }
+.detail .m-headline { font-size: 17px; font-weight: 600; color: var(--coral-dark); margin: 0 0 20px; }
+.detail .m-fine { font-size: 10px; line-height: 1.65; color: var(--muted); margin: 16px 0 0; }
+.detail section > img { max-width: 100%; }
+
+/* 1. Trust strip */
+.detail .m-trust { background: #f6f5f3; text-align: center; padding: 30px 40px; }
+.m-trust h2 { font-size: 16px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4px; }
+.m-trust-brand { color: var(--accent); font-weight: 700; font-size: 13px; margin-bottom: 14px; }
+.m-trust p:not(.m-trust-brand):not(.m-fine) { font-size: 12px; color: var(--muted); }
+.m-trust .m-fine { margin-top: 12px; }
+
+/* 2. Dark social proof */
+.detail .m-social {
+  background: #241e1b; color: #fff; padding: 46px 42px;
+  display: grid; grid-template-columns: 270px 1fr; gap: 40px; align-items: center;
+}
+.m-social > img { width: 100%; background: var(--peach-soft); }
+.m-social .m-product-name { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: #d9b3a5; margin-bottom: 14px; }
+.m-social h2 { color: #fff; font-size: clamp(23px, 3.4vw, 34px); }
+.m-social h2 span { color: #f0a98e; }
+.m-social .m-channel { font-size: 14px; color: #f3ddd2; margin-top: 14px; }
+.m-social .m-fine { color: #b9a8a0; }
+
+/* 3. Photographic hero */
+.detail .m-hero {
+  position: relative; min-height: 360px; padding: 40px;
+  background: var(--peach-soft) url('../official/korean/mask-hero.jpg') center / cover no-repeat;
+  display: flex; align-items: flex-end;
+}
+.m-hero::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(250,230,220,0) 28%, rgba(250,230,220,.94) 100%);
+}
+.m-hero > div { position: relative; }
+.m-hero h2 { max-width: 580px; font-size: clamp(25px, 3.6vw, 38px); }
+.m-hero .m-hero-name { font-weight: 700; font-size: 14px; }
+.m-hero .m-hero-small { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--coral-dark); margin-bottom: 12px; }
+.m-hero .m-hero-sub {
+  display: inline-block; margin: 4px 0 0; padding: 6px 11px;
+  background: rgba(255,255,255,.82); font-size: 12px; color: var(--coral-dark);
+}
+
+/* 4. Three-claim strip */
+.detail .m-claims {
+  color: #fff; padding: 74px 40px 34px;
+  background: linear-gradient(180deg, rgba(36,30,27,.12), rgba(36,30,27,.74)),
+              url('../official/korean/mask-jaw.jpg') center / cover no-repeat;
+}
+.m-claims-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.m-claims-grid div { border-top: 2px solid rgba(255,255,255,.8); padding-top: 14px; font-size: 14px; font-weight: 700; line-height: 1.4; }
+.m-claims .m-fine { color: #e7d7d0; }
+
+/* 5. Question panel */
+.detail .m-question { background: var(--peach-soft); text-align: center; padding: 56px 40px; }
+.m-bubbles { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.m-bubble {
+  position: relative; background: #fff; border-radius: 18px;
+  padding: 18px 22px; max-width: 300px; font-size: 14px; font-weight: 600;
+  box-shadow: 0 6px 18px rgba(120,70,50,.08);
+}
+.m-bubble::after {
+  content: ""; position: absolute; bottom: -9px; left: 36px;
+  border-width: 10px 10px 0; border-style: solid; border-color: #fff transparent transparent transparent;
+}
+.m-ellipsis { font-size: 24px; letter-spacing: .2em; color: var(--accent); margin: 22px 0 8px; }
+.m-question .m-answer { max-width: 620px; margin: 0 auto; font-size: 14px; }
+
+/* 6. Product hero */
+.detail .m-product-hero { background: linear-gradient(180deg, #fff, var(--peach-bg)); text-align: center; padding: 60px 40px; }
+.m-product-hero img { width: min(360px, 80%); margin: 24px auto; }
+.m-product-hero .m-size { font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+
+/* 7. Point 1 */
+.detail .m-point1 { background: #fff; }
+.m-cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 26px 0 30px; }
+.m-card { background: var(--peach-bg); border: 1px solid var(--peach-line); padding: 20px 18px; }
+.m-badge {
+  display: inline-block; font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
+  font-weight: 700; color: #fff; background: var(--accent);
+  padding: 4px 9px; border-radius: 20px; margin-bottom: 12px;
+}
+.m-card p { font-size: 12px; color: var(--muted); margin: 0; }
+.m-sphere-wrap { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.m-sphere-wrap img { width: min(350px, 100%); }
+.m-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.m-chip {
+  font-size: 11px; font-weight: 600; border: 1px solid var(--peach-line);
+  background: var(--peach-bg); color: var(--coral-dark); padding: 6px 11px; border-radius: 20px;
+}
+
+/* 8. Melittin spotlight */
+.detail .m-melittin {
+  background: var(--peach-bg); padding: 56px 42px;
+  display: grid; grid-template-columns: 360px 1fr; gap: 42px; align-items: center;
+}
+.m-melittin > img { width: 100%; max-width: 360px; }
+.m-melittin .m-highlight {
+  display: inline-block; color: var(--accent); font-size: clamp(23px, 3.2vw, 34px);
+  font-weight: 700; line-height: 1.2; border-bottom: 3px solid #f0b79e;
+  padding-bottom: 4px; margin: 4px 0 16px;
+}
+.m-melittin p:not(.m-overline):not(.m-sub):not(.m-highlight) { font-size: 14px; line-height: 1.75; }
+.m-research-row { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 20px; font-size: 12px; font-weight: 600; }
+.m-research-row span { color: var(--coral-dark); }
+
+/* 9. Point 2 */
+.detail .m-point2 { background: #fff; }
+.m-liposomes { width: 100%; }
+.m-captions { display: flex; justify-content: space-between; gap: 16px; font-size: 11px; color: var(--muted); margin-top: 10px; }
+
+/* 10. Point 3 */
+.detail .m-point3 { background: var(--peach-bg); }
+.m-lift { display: grid; grid-template-columns: .95fr 1fr; gap: 28px; align-items: center; }
+.m-lift img { width: 100%; }
+.m-lift-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.m-lift-cell { background: #fff; border: 1px solid var(--peach-line); padding: 12px 8px; text-align: center; }
+.m-lift-cell b { display: block; font-size: 15px; color: var(--accent); }
+.m-lift-cell span { font-size: 10px; color: var(--muted); }
+
+/* 11. One-use change */
+.detail .m-once { background: #fff; }
+.m-results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
+.m-result { border: 1px solid var(--peach-line); background: var(--peach-bg); overflow: hidden; }
+.m-result img { width: 100%; }
+.m-result-body { padding: 14px; }
+.m-result h3 { font-size: 13px; margin-bottom: 6px; }
+.m-result .m-numbers { font-size: 12px; color: var(--accent); font-weight: 700; margin: 0; }
+
+/* 12. Closing statement */
+.detail .m-closing { background: linear-gradient(135deg, #fbe4d7, #f6c9b4); text-align: center; padding: 64px 42px; }
+.m-closing h2 { max-width: 680px; margin: 0 auto 14px; }
+.m-closing p { max-width: 620px; margin: 0 auto; font-size: 14px; }
+
+/* 13. How to use */
+.detail .m-how { background: var(--sage); padding: 52px 42px; }
+.m-how h2 { font-size: 14px; letter-spacing: .2em; margin-bottom: 0; }
+.m-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 26px; }
+.m-step { position: relative; padding-left: 48px; font-size: 13px; line-height: 1.7; }
+.m-step .m-num { position: absolute; left: 0; top: -4px; font-size: 34px; font-weight: 700; color: #7e9a82; }
+
+/* 14. Product information */
+.detail .m-info { background: #f7f6f4; padding: 48px 42px; }
+.m-info h2 { font-size: 18px; letter-spacing: .04em; margin-bottom: 18px; }
+.m-info table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.m-info th, .m-info td { border-top: 1px solid #e6e2de; padding: 12px 14px; text-align: left; vertical-align: top; line-height: 1.7; }
+.m-info th { width: 170px; font-weight: 700; background: #f1efec; }
+.m-info tr:first-child th, .m-info tr:first-child td { border-top: 1px solid #dcd7d2; }
+.m-info td p { margin: 0 0 6px; }
+.m-info td p:last-child { margin-bottom: 0; }
+
+@media (max-width: 760px) {
+  .detail section,
+  .detail .m-trust,
+  .detail .m-question,
+  .detail .m-product-hero,
+  .detail .m-closing,
+  .detail .m-how { padding: 36px 22px; }
+  .detail .m-social,
+  .detail .m-melittin { grid-template-columns: 1fr; gap: 22px; padding: 34px 22px; }
+  .m-social > img { max-width: 220px; }
+  .m-melittin > img { max-width: 240px; }
+  .detail .m-hero { min-height: 300px; padding: 28px 22px; }
+  .detail .m-claims { padding: 60px 22px 26px; }
+  .m-claims-grid { grid-template-columns: 1fr; gap: 12px; }
+  .m-cards3, .m-results, .m-lift-grid, .m-steps { grid-template-columns: 1fr 1fr; }
+  .m-lift { grid-template-columns: 1fr; }
+  .detail .m-info { padding: 34px 22px; }
+  .m-info th { width: 120px; }
+}
+
+@media (max-width: 480px) {
+  .detail section,
+  .detail .m-trust,
+  .detail .m-question,
+  .detail .m-product-hero,
+  .detail .m-closing,
+  .detail .m-how { padding: 30px 18px; }
+  .m-cards3, .m-results, .m-lift-grid, .m-steps { grid-template-columns: 1fr; }
+  .m-bubbles { flex-direction: column; align-items: center; }
+  .m-captions { flex-direction: column; gap: 4px; }
+  .m-info table, .m-info tbody, .m-info tr, .m-info th, .m-info td { display: block; width: 100%; }
+  .m-info th { border-bottom: 0; padding-bottom: 2px; }
+  .m-info td { border-top: 0; padding-top: 0; padding-bottom: 14px; }
+}
