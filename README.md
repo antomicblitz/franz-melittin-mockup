@@ -38,7 +38,7 @@ Every demo page carries the exact site-wide notice: "Internal concept · assumes
 
 ## Claims and limits
 
-Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. Every favourable outcome in the story is a qualitative illustration invented for internal demonstration. None are measured SP²TX data, clinical evidence or finished-product results, and no numeric efficacy readouts appear. No timelines or pending-result placeholders remain. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store-page claims remain attributed to the Franz US product pages.
+Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. Every favourable outcome in the story is a qualitative illustration invented for internal demonstration. None are measured SP²TX data, clinical evidence or finished-product results, and no numeric efficacy readouts appear. No timelines or pending-result placeholders remain. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store-page claims remain attributed to the Franz US and Korean store product pages.
 
 ## Hosting and access
 
