@@ -1,6 +1,6 @@
 {
   "source": "FRANZ Skincare USA public storefront",
-  "status": "Direct downloads unavailable in build runtime. Local SVG art used.",
+  "status": "Official store photography and wordmark are staged locally under assets/official/derived. Pages reference local files only.",
   "direct_urls": [
     {
       "name": "toner",
@@ -30,6 +30,58 @@
       "image": "scalp",
       "page": "https://franzskincareusa.com/collections/all/products/meli-care-scalp-clear-ampoule-15ml",
       "shopify_json": "https://franzskincareusa.com/products/meli-care-scalp-clear-ampoule-15ml.js"
+    }
+  ],
+  "derived": [
+    {
+      "file": "assets/official/derived/logo-dark.png",
+      "source": "https://franzskincareusa.com/cdn/shop/files/Logo_text_nbg.png?v=1705629564&width=600",
+      "note": "Recolour of Logo_text_nbg.png to site ink #23382c for the light header and footer."
+    },
+    {
+      "file": "assets/official/derived/logo-white.png",
+      "source": "https://franzskincareusa.com/cdn/shop/files/Logo_text_nbg.png?v=1705629564&width=600",
+      "note": "Original white wordmark, retained for dark backgrounds."
+    },
+    {
+      "file": "assets/official/derived/hero-brand.jpg",
+      "source": "https://franzskincareusa.com/cdn/shop/files/brand1.jpg?v=1779090409&width=1600"
+    },
+    {
+      "file": "assets/official/derived/product-toner.jpg",
+      "source": "https://franzskincareusa.com/cdn/shop/files/1-150.webp?v=1786328980"
+    },
+    {
+      "file": "assets/official/derived/product-patch.jpg",
+      "source": "https://franzskincareusa.com/cdn/shop/files/9f8672007512f8db38bf1f98bfc01d32.jpg?v=1793349050"
+    },
+    {
+      "file": "assets/official/derived/product-scalp.jpg",
+      "source": "https://franzskincareusa.com/cdn/shop/files/THUMB3_299de1a4-1efd-454e-811f-b72e8c1bd47d.webp?v=1786328807"
+    },
+    {
+      "file": "assets/official/derived/meli-range.jpg",
+      "source": "https://franzskincareusa.com/cdn/shop/files/meli.jpg?v=1779172751&width=1200"
+    },
+    {
+      "file": "assets/official/derived/peptide-range.jpg",
+      "source": "https://franzskincareusa.com/cdn/shop/files/peptide.jpg?v=1779080488&width=1200"
+    },
+    {
+      "file": "assets/official/derived/melitin-drop.png",
+      "source": "https://franzskincareusa.com/cdn/shop/files/img_ingredient3.png?v=1778579374&width=670"
+    },
+    {
+      "file": "assets/official/derived/delivery-lifestyle.jpg",
+      "source": "https://franzskincareusa.com/cdn/shop/files/brand21.jpg?v=1779090736&width=1200"
+    },
+    {
+      "file": "assets/official/derived/delivery-skin.png",
+      "source": "https://franzskincareusa.com/cdn/shop/files/skin_02.png?v=1778583115&width=1200"
+    },
+    {
+      "file": "assets/official/derived/delivery-liquid.png",
+      "source": "https://franzskincareusa.com/cdn/shop/files/liquid_01.png?v=1778583745&width=1200"
     }
   ]
 }

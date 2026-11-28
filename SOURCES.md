@@ -6,10 +6,12 @@
 
 **Current product pages:**
 
-- https://franzskincareusa.com/products/meli-cica-trouble-control-toner-150ml — listed 30 ppm melittin and bee-derived language; foam-to-liquid toner; ingredients.
-- https://franzskincareusa.com/collections/shop-all/products/early-spot-patch — 72 patches, thin format, Cica, S-melittin and alloferon listed.
-- https://franzskincareusa.com/collections/all/products/meli-care-scalp-clear-ampoule-15ml — listed 30 ppm melittin and Cica, leave-on format.
+- https://franzskincareusa.com/products/meli-cica-trouble-control-toner-150ml — name `Meli-Cica Trouble Control Toner (30ml / 150ml)`, $7.00 for 30ml, "Bubble Toner with 30ppm Melittin for Acne-Prone & Oily Skin", Witch Hazel Leaf Extract / Melittin 30ppm / Franz AC Complex / Niacinamide, sebum improved by 49.81% after 4 weeks.
+- https://franzskincareusa.com/collections/shop-all/products/early-spot-patch — name `Early Spot Patch (72 Patches)`, $10.00, "Camouflage & Conquer", 0.013mm ultra-thin, 12mm, make-up ready, UVA 99.4% / UVB 99.9%, currently out of stock with a free-toner promotion.
+- https://franzskincareusa.com/collections/all/products/meli-care-scalp-clear-ampoule-15ml — name `Meli-Care Scalp Clear Ampoule (15ml)`, $25.00, "Oil Control Root Care", thinning-hair / scalp-trouble / oil-control framing.
 
 **Science storytelling reference:** https://zbiotics.com/pages/how-it-works — explanatory problem/ingredient/mechanism narrative used as inspiration, not copied page code or visuals.
 
-**Asset status:** All files in `assets/` are original editable SVG concepts generated for this demo. No direct copies of official assets were retrieved. The artwork is not a photograph, molecular structure, microscopy image or experimental result. The logo is a text-only concept wordmark, not a verified official vector logo. Product labels are illustrative, not a reproduction of regulated packaging. The URL manifest contains verified links for some source assets; downloads failed in this environment. The included script can download further Shopify product images if Internet access is available.
+**Official store photography and wordmark:** The product and lifestyle photographs and the FRANZ wordmark used by the pages are official Franz Skincare USA store assets retrieved from `franzskincareusa.com/cdn/shop/files/...`. `asset-sources.json` records one official source URL per derived file, and `logo-dark.png` is a recolour of `Logo_text_nbg.png` to the site ink colour. These assets are used unlicensed for this internal prototype only and require permission before any external use. The store figures (49.81% sebum, UVA 99.4%, UVB 99.9%) appear only in product and collection copy labelled as Franz US store product-page claims, never as SP²TX findings.
+
+**Remaining concept artwork:** The assay and experiment diagrams (`nature.svg`, `peptide.svg`, `lab.svg`, `quality.svg`, `skin.svg`, `inflammation.svg`) and the favicon are original concept illustrations for this demo. They illustrate the SP²TX programme and are not photographs, molecular structures, microscopy images or experimental results. No checkout, data collection or claim of completed testing is present.
