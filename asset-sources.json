@@ -339,24 +339,7 @@
     }
   ],
   "demonstration_results": {
-    "status": "Invented illustrative values for internal marketing demonstration only. Not real SP2TX assay data.",
-    "framing": "Copy is written as if the in vitro validation package completed successfully.",
-    "values": {
-      "physicochemical": {
-        "purity_percent": 99.8,
-        "observation": "single dominant HPLC peak"
-      },
-      "raw264_7": {
-        "nitric_oxide_reduction_percent": 38,
-        "il6_reduction_percent": 29,
-        "concentration_ug_ml": 10
-      },
-      "hacat": {
-        "scratch_closure_percent": 78,
-        "control_closure_percent": 41,
-        "viability_percent": 92,
-        "readout_hours": 24
-      }
-    }
+    "status": "Qualitative illustrations of hypothetical favourable findings for internal demonstration only. Not measured SP2TX data.",
+    "framing": "No numeric experimental results are presented."
   }
 }
