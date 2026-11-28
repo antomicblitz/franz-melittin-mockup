@@ -2,7 +2,7 @@
 
 A premium consumer-facing ingredient story for internal FRANZ and SP²TX demonstration. It is not approved advertising, a formulation change or a finished-product test.
 
-This version assumes a hypothetical scenario in which Youngho's planned experiments completed successfully and met their intended objectives. The purpose is to show how favourable results could strengthen Franz ingredient marketing. Illustrative evidence panels describe direction only and show no measured values.
+This version is written as if Youngho's in vitro validation package completed successfully and returned favourable results. The purpose is to show how those results could strengthen Franz ingredient marketing. The SP²TX values on the site are invented illustrative figures for this internal demonstration, not measured data.
 
 ## Run the demo
 
@@ -29,7 +29,7 @@ Every page carries a discreet site-wide notice: "Internal concept · assumes suc
 
 ## Claims and limits
 
-Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. The SP²TX outcome panels are hypothetical illustrations with no measured values. The programme objective cards are not timelines or pending-result placeholders in the visible narrative. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store claims remain attributed to the Franz US product pages.
+Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. The SP²TX outcome panels use invented illustrative values that are clearly labelled as internal demonstration figures. The validation cards report completed illustrative results and contain no timelines or pending-result placeholders. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store claims remain attributed to the Franz US product pages.
 
 ## Hosting and access
 
