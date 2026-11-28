@@ -290,6 +290,26 @@ body.sf-page {
 .detail img { width: 100%; height: auto; }
 .detail-bleed { width: 100%; }
 
+/* Concise evidence note on the AFTER listings: readable, not a banner */
+.sf-evidence-note {
+  margin: 26px 0;
+  padding: 14px 18px;
+  background: #faf9f7;
+  border-left: 2px solid var(--accent, #c9674f);
+  color: #5d5751;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.sf-evidence-note strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--sf-ink);
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.sf-evidence-note p { margin: 0; }
+
 /* Discreet research markers used on the AFTER listings */
 .refmark {
   font-size: .62em;

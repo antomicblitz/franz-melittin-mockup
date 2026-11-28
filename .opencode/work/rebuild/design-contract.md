@@ -22,7 +22,13 @@ consumer-facing product listings. Both products share the storefront shell in
   intention", and "we follow its character in the lab". Soothing, calming, skin
   comfort and visible-redness reduction are cosmetic appearance language only.
   Every such claim stays ingredient-level and in vitro; no in vitro result is
-  transferred to the finished formula.
+  transferred to the finished formula. Use "demonstrated anti-inflammatory
+  activity in vitro" and "supports skin-cell recovery in laboratory studies".
+  Without hedging those affirmative claims, each AFTER listing carries one concise
+  evidence note: findings are from ingredient-level laboratory studies; promising
+  in vitro results do not necessarily translate into finished-product benefits;
+  individual experiences may vary; no FDA evaluation or endorsement is implied.
+  The internal-demonstration notice remains explicit at the top of every page.
 - The substantive AFTER change is confined to melittin ingredient marketing:
   replace or recreate the melittin graphics and their short copy. The BEFORE pages
   remain the untouched source reference. The AFTER pages may also correct visible
@@ -219,13 +225,13 @@ Full mask INCI (paste as one paragraph):
 - Section 3 hero: add a short subline under the title:
   `High-purity, precisely synthesized melittin.` Ingredient research marker [R1] after `melittin`.
 - Section 7: keep all three cards. Change only the Melittin card body to:
-  `High-purity, precisely synthesized melittin with demonstrated anti-inflammatory activity. Skin-cell compatibility and recovery support demonstrated in vitro.` Add [R1][R2][R3] at the end.
+  `High-purity, precisely synthesized melittin with demonstrated anti-inflammatory activity in vitro. Skin-cell compatibility demonstrated in vitro; it supports skin-cell recovery in laboratory studies.` Add [R1][R2][R3] at the end.
 - Replace section 8 entirely with a new melittin graphics panel, same position and size, still using mask-gold-bubble.jpg:
   overline `Attentive to the skin's own strength`
   `FRANZ proprietary ingredient`
-  `Melittin with demonstrated anti-inflammatory activity.` (highlighted headline)
-  body `High-purity, precisely synthesized melittin. Skin-cell compatibility demonstrated in vitro, with support for skin-cell recovery in the functional experiments.` Then a compact three-item row:
-  `High-purity synthesis` [R1] · `Skin-cell compatibility in vitro` [R2] · `Anti-inflammatory activity demonstrated` [R3]
+  `Melittin with demonstrated anti-inflammatory activity in vitro.` (highlighted headline)
+  body `High-purity, precisely synthesized melittin. Skin-cell compatibility demonstrated in vitro. It supports skin-cell recovery in laboratory studies.` Then a compact three-item row:
+  `High-purity synthesis` [R1] · `Skin-cell compatibility in vitro` [R2] · `Anti-inflammatory activity in vitro` [R3]
   Keep the footnote style small, no repeated disclaimers.
 - Section 9: in the liposome headline, replace `1,600×` with the same copy; add one marker [R4] after `liposomes` in the headline only. Nothing else changes.
 - Do not add markers to sections 1, 2, 4, 5, 6, 10, 11, 12, 13, 14.
@@ -373,11 +379,11 @@ Full scalp INCI:
 - Section 1 hero: add one short line under the hashtags:
   `High-purity, precisely synthesized melittin.` marker [R1] after `melittin`.
 - Section 7: keep the existing sebum copy, high-purity line and human-use chart untouched. Change only the melittin explanatory sentence to:
-  `High-purity, precisely synthesized melittin with demonstrated anti-inflammatory activity. Skin-cell compatibility and recovery support demonstrated in vitro, supporting a calmer, more comfortable scalp appearance.` Add [R1][R2][R3] at the end. Keep the `*Ingredient characteristics only.` footnote unchanged.
+  `High-purity, precisely synthesized melittin with demonstrated anti-inflammatory activity in vitro. Skin-cell compatibility demonstrated in vitro; it supports skin-cell recovery in laboratory studies, for a calmer, more comfortable scalp appearance.` Add [R1][R2][R3] at the end. Keep the `*Ingredient characteristics only.` footnote unchanged.
 - Replace the `Melittin's scalp-purifying power*` graphic in section 8 with a new panel in the same position, using scalp-hair-shaft.jpg:
-  headline `Melittin with demonstrated anti-inflammatory activity.`
-  body `High-purity, precisely synthesized melittin. Skin-cell compatibility demonstrated in vitro; functional experiments support skin-cell recovery.` Add [R1][R2][R3][R4] after the sentence.
-  small row `High-purity synthesis` `Skin-cell compatibility in vitro` `Anti-inflammatory activity demonstrated`
+  headline `Melittin with demonstrated anti-inflammatory activity in vitro.`
+  body `High-purity, precisely synthesized melittin. Skin-cell compatibility demonstrated in vitro. It supports skin-cell recovery in laboratory studies.` Add [R1][R2][R3][R4] after the sentence.
+  small row `High-purity synthesis` `Skin-cell compatibility in vitro` `Anti-inflammatory activity in vitro`
   Keep the existing 90.6% / 96.2% chart and its internal-test footnote as they are.
 - Do not add markers to sections 2, 3, 4, 5, 6, 9, 10, 11, 12, 13.
 
