@@ -88,7 +88,7 @@ body.sf-page {
   background: var(--sc-mint);
   border: 1px solid var(--sc-line);
 }
-.sc-crop--shaft img { object-position: 50% 0%; opacity: .3; filter: grayscale(1); }
+.sc-crop--shaft img { object-position: 50% 0%; object-fit: contain; }
 .sc-crop--shaft::after {
   content: "";
   position: absolute;
@@ -188,19 +188,8 @@ body.sf-page {
 }
 .sc-photo--wide img { height: auto; }
 .sc-photo-right { left: auto !important; right: 8px; }
-.sc-thermal { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
-.sc-thermal div {
-  height: 170px;
-  display: grid;
-  place-items: end start;
-  padding: 12px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-.sc-thermal .sc-warm { background: linear-gradient(135deg, #e7bc9a, #d98c69); color: #5a2c18; }
-.sc-thermal .sc-cool { background: linear-gradient(135deg, #cfe9df, #8cc7b1); color: #0e4736; }
+.sc-thermal { display: block; }
+.sc-thermal img { width: 100%; height: auto; display: block; }
 
 /* Stamp */
 .sc-stamp {
