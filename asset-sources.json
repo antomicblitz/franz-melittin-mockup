@@ -240,16 +240,16 @@
     }
   ],
   "video": {
-    "file": "assets/generated/sp2tx-toner-apply.mp4",
+    "file": "assets/generated/sp2tx-toner-apply-micro.mp4",
     "used_on": "science.html (hero)",
-    "origin": "Generated for this prototype by the video-gen MCP (video_generate, MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
+    "origin": "Generated for this prototype by the video-gen MCP (MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
     "first_frame": "assets/official/derived/delivery-lifestyle.jpg",
     "first_frame_source": "https://franzskincareusa.com/cdn/shop/files/brand21.jpg?v=1779090736&width=1200",
-    "prompt": "A serene woman gracefully applying facial toner: she gently pats the toner onto her cheek and face with her fingertips, eyes soft and calm, subtle natural motion of her hand and face, soft diffused daylight, gentle almost imperceptible camera drift, editorial skincare commercial, photorealistic smooth motion, consistent identity and framing with the first frame, no text, no captions, no watermark, no logos",
-    "seed": 424242,
-    "output": "/home/antonio/gen-videos/sp2tx-toner-apply.mp4",
-    "format": "H.264 MP4, 1152x768, 24fps, 124 frames, 5.167 s, with AAC audio",
-    "note": "AI image-to-video animation seeded from an official Franz lifestyle photograph. The motion is generated, not a recording of a real person applying a real product, and no visible disclaimer is shown on the page."
+    "prompt": "Original toner-application prompt extended with a slow zoom into a realistic microscopic skin cross-section where a red inflamed area settles into calm tissue. Explicitly no text, watermark, bacteria killing or product efficacy claim.",
+    "seed": 424243,
+    "output": "/home/antonio/gen-videos/sp2tx-toner-apply-micro.mp4",
+    "format": "H.264 MP4 with AAC, 1152x768, 24fps, 243 frames, 10.125 s",
+    "note": "AI-generated concept video seeded from an official Franz lifestyle photograph. The microscopic section is stylized, not microscopy, and the settling redness is an illustrative visual metaphor, not a clinical or finished-product result."
   },
   "published_evidence": [
     {
@@ -317,6 +317,25 @@
       "js": "assets/js/franz-biotech.js",
       "provenance": "Programmatic comparison layout and empty reusable data slots. No SP2TX results are represented.",
       "background_image": "assets/generated/derived/biotech-synthesis.jpg is the AI-generated lab backdrop recorded in generated[] above; it is illustrative only."
+    }
+  ],
+  "superseded_video": {
+    "file": "assets/generated/sp2tx-toner-apply.mp4",
+    "used_on": "science.html (hero)",
+    "origin": "Generated for this prototype by the video-gen MCP (video_generate, MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
+    "first_frame": "assets/official/derived/delivery-lifestyle.jpg",
+    "first_frame_source": "https://franzskincareusa.com/cdn/shop/files/brand21.jpg?v=1779090736&width=1200",
+    "prompt": "A serene woman gracefully applying facial toner: she gently pats the toner onto her cheek and face with her fingertips, eyes soft and calm, subtle natural motion of her hand and face, soft diffused daylight, gentle almost imperceptible camera drift, editorial skincare commercial, photorealistic smooth motion, consistent identity and framing with the first frame, no text, no captions, no watermark, no logos",
+    "seed": 424242,
+    "output": "/home/antonio/gen-videos/sp2tx-toner-apply.mp4",
+    "format": "H.264 MP4, 1152x768, 24fps, 124 frames, 5.167 s, with AAC audio",
+    "note": "AI image-to-video animation seeded from an official Franz lifestyle photograph. The motion is generated, not a recording of a real person applying a real product, and no visible disclaimer is shown on the page."
+  },
+  "asset_usage_notes": [
+    {
+      "file": "assets/official/derived/product-toner.jpg",
+      "usage": "Official Franz toner photograph now used in the index.html Meet melittin feature and the science.html Meet melittin section, replacing an AI-generated bottle render.",
+      "attribution": "Official Franz Skincare USA store asset recorded in derived[] above; used unlicensed for this internal prototype only."
     }
   ]
 }
