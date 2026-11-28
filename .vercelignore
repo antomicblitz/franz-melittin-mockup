@@ -9,4 +9,6 @@ assets/raster/
 tools/
 __pycache__/
 .opencode/
+.playwright-mcp/
+preview/
 .DS_Store
