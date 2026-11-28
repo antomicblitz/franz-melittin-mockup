@@ -347,32 +347,34 @@
       "file": "assets/generated/story-skin.mp4",
       "used_on": "science.html (skin problem)",
       "poster": "assets/generated/derived/story-skin-poster.jpg",
-      "prompt": "Image-to-video from a generated premium still: two smooth cream swatches, pale sage and warm rose, on cream background; the rose swatch gently pulses and softens. No text, no people, no science.",
+      "prompt": "Concept 3D cross-section: red activity building under the surface around one pore.. No text, no labels, no numbers, no people, no organisms.",
       "seed": 0,
       "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD still, then MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
       "format": "H.264 MP4, 1344x768, 24fps, 124 frames, 5 s",
-      "note": "AI-generated concept visual. Illustrative and hypothetical, not microscopy, clinical evidence or a finished-product result. Plays as a muted loop; reduced-motion visitors see a static poster frame.",
+      "note": "AI-generated concept illustration of a mechanism, not microscopy, a measurement, clinical evidence or a finished-product result. Label shown on the page in plain HTML. Red activity gently pulses beneath the surface. Plays as a muted loop; reduced-motion visitors see a static poster.",
       "first_frame": "assets/generated/derived/story-skin-source.png"
     },
     {
       "file": "assets/generated/story-calming.mp4",
       "used_on": "science.html (calming properties)",
       "poster": "assets/generated/derived/story-calming-poster.jpg",
-      "prompt": "Abstract luxury skincare visual, pale silk with soft amber light cooling to sage, gentle ripples of light, slow elegant motion, no objects, no text, no people, no cells.",
-      "seed": 31,
-      "origin": "Generated for this prototype by the video-gen MCP (MiniMax H3 text-to-video) on the antonios-beast RTX 4090.",
+      "prompt": "Concept 3D cross-section: the warm glow easing into a calm pale surface.. No text, no labels, no numbers, no people, no organisms.",
+      "seed": 0,
+      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD still, then MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
       "format": "H.264 MP4, 1344x768, 24fps, 124 frames, 5 s",
-      "note": "AI-generated concept visual. Illustrative and hypothetical, not microscopy, clinical evidence or a finished-product result. Plays as a muted loop; reduced-motion visitors see a static poster frame."
+      "note": "AI-generated concept illustration of a mechanism, not microscopy, a measurement, clinical evidence or a finished-product result. Label shown on the page in plain HTML. The warm glow slowly fades into calm. Plays as a muted loop; reduced-motion visitors see a static poster.",
+      "first_frame": "assets/generated/derived/story-calming-source.png"
     },
     {
       "file": "assets/generated/story-recovery.mp4",
       "used_on": "science.html (skin recovery)",
       "poster": "assets/generated/derived/story-recovery-poster.jpg",
-      "prompt": "Luxury skincare commercial, a drop of pale translucent serum spreading slowly across a smooth dewy cream surface, sage and ivory palette, diffused studio light, no text, no people, no cells.",
-      "seed": 21,
-      "origin": "Generated for this prototype by the video-gen MCP (MiniMax H3 text-to-video) on the antonios-beast RTX 4090.",
+      "prompt": "Continuation of the same cross-section: the pale surface covers the red area until skin looks even.. No text, no labels, no numbers, no people, no organisms.",
+      "seed": 0,
+      "origin": "Generated for this prototype by the video-gen MCP (Chroma1-HD still, then MiniMax H3 image-to-video) on the antonios-beast RTX 4090.",
       "format": "H.264 MP4, 1344x768, 24fps, 124 frames, 5 s",
-      "note": "AI-generated concept visual. Illustrative and hypothetical, not microscopy, clinical evidence or a finished-product result. Plays as a muted loop; reduced-motion visitors see a static poster frame."
+      "note": "AI-generated concept illustration of a mechanism, not microscopy, a measurement, clinical evidence or a finished-product result. Label shown on the page in plain HTML. The pale surface spreads over the redness and settles. Plays as a muted loop; reduced-motion visitors see a static poster.",
+      "first_frame": "assets/generated/derived/story-recovery-source.png"
     }
   ]
 }
