@@ -279,6 +279,41 @@
       "source_url": "https://antonios-beast.tail00c827.ts.net:8935/sp2tx-research-cells.png",
       "seed": 72005,
       "note": "Stylized laboratory scene with a multiwell cell culture plate, used for the SP2TX programme section. Clean diagrammatic conceptual illustration, not microscopy, laboratory data or experimental imagery."
+    },
+    {
+      "file": "assets/generated/science-v2/irritation.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype with experimental_image_generate (openrouter/microsoft/mai-image-2.7-flash) and converted to an optimised JPEG.",
+      "source_prompt_summary": "Simplified concept illustration of an irritated hair follicle; not microscopy or assay imagery.",
+      "note": "AI concept image with no text, no measured result and no finished-product claim. Replaces an earlier science-page image."
+    },
+    {
+      "file": "assets/generated/science-v2/calm.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype with experimental_image_generate (openrouter/microsoft/mai-image-2.7-flash) and converted to an optimised JPEG.",
+      "source_prompt_summary": "Simplified concept comparison of an inflamed and a calm follicle; not microscopy or assay imagery.",
+      "note": "AI concept image with no text, no measured result and no finished-product claim. Replaces an earlier science-page image."
+    },
+    {
+      "file": "assets/generated/science-v2/recovery.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype with experimental_image_generate (openrouter/microsoft/mai-image-2.7-flash) and converted to an optimised JPEG.",
+      "source_prompt_summary": "Simplified concept illustration of skin cells closing a gap; not microscopy or assay imagery.",
+      "note": "AI concept image with no text, no measured result and no finished-product claim. Replaces an earlier science-page image."
+    },
+    {
+      "file": "assets/generated/science-v2/bee-derived.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype with experimental_image_generate (openrouter/microsoft/mai-image-2.7-flash) and converted to an optimised JPEG.",
+      "source_prompt_summary": "Editorial macro photograph of a honeybee on a flower; illustrates origin, not a laboratory record.",
+      "note": "AI concept image with no text, no measured result and no finished-product claim. Replaces an earlier science-page image."
+    },
+    {
+      "file": "assets/generated/science-v2/high-purity.jpg",
+      "used_on": "science.html",
+      "origin": "Generated for this prototype with experimental_image_generate (openrouter/microsoft/mai-image-2.7-flash) and converted to an optimised JPEG.",
+      "source_prompt_summary": "Editorial still life of laboratory glassware; illustrates precision and purity, not a real synthesis result.",
+      "note": "AI concept image with no text, no measured result and no finished-product claim. Replaces an earlier science-page image."
     }
   ],
   "video": {
