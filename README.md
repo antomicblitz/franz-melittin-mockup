@@ -2,7 +2,7 @@
 
 A premium consumer-facing ingredient story for internal FRANZ and SP²TX demonstration. It is not approved advertising, a formulation change or a finished-product test.
 
-This version is written as if Youngho's in vitro validation package completed successfully and returned favourable results. The purpose is to show how those results could strengthen Franz ingredient marketing. The SP²TX values on the site are invented illustrative figures for this internal demonstration, not measured data.
+This version is written as though Youngho's in vitro validation package completed successfully and returned favourable results. The purpose is to show, qualitatively, how such results could strengthen Franz ingredient marketing. Every favourable outcome shown is an illustrative scenario invented for internal demonstration. None are measured data, clinical evidence or finished-product results.
 
 ## Run the demo
 
@@ -16,20 +16,21 @@ Then open `http://localhost:8000/science.html`. Start at `index.html` for the fu
 
 ## The story
 
-The science page follows six steps: why skin gets irritated, meet melittin, the calming response, skin renewal, precision manufacturing and Franz products. Each main section has a short headline, one or two plain sentences and a meaningful visual. Technical detail, assay methods and references are in native `<details>` elements.
+The science page is built around six concise sections: a hero introducing melittin, why skin gets irritated, calming properties, skin recovery, ingredient quality and Franz products. Each has a short headline, a plain lead and one qualitative visual. Favourable outcomes are described qualitatively, never as measured data, clinical evidence or finished-product benefits. Technical detail, assay methods, references and caveats live only in the optional `sources.html`, linked from the footer.
 
 Every page carries a discreet site-wide notice: "Internal concept · assumes successful experimental outcomes · not approved advertising".
 
 - `index.html`: discover page with an official Franz toner photograph in the Meet melittin feature.
-- `science.html`: the full ingredient story, with the generated hero video, interactive diagrams and compact evidence panels.
-- `collection.html` and `products/`: official Franz product photography and product-specific ingredient lines that link into the relevant science sections.
+- `science.html`: the six-section ingredient story, with the generated hero video and simple qualitative visuals.
+- `sources.html`: optional home for references and caveats, linked from every footer.
+- `collection.html` and `products/`: official Franz product photography and simple benefit lines that link back to the story.
 - `partials/` and `assets/css/franz-*.css`, `assets/js/franz-*.js`: reusable visual components. No framework.
-- `data/evidence.json`: metadata for the published figures kept in expandable evidence panels.
+- `data/evidence.json`: retained metadata for published figures, no longer surfaced in the main story.
 - `SOURCES.md` and `asset-sources.json`: citations, asset provenance and unresolved limitations.
 
 ## Claims and limits
 
-Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. The SP²TX outcome panels use invented illustrative values that are clearly labelled as internal demonstration figures. The validation cards report completed illustrative results and contain no timelines or pending-result placeholders. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store claims remain attributed to the Franz US product pages.
+Published cell and animal findings are independent research, not SP²TX data or human clinical evidence. Every favourable outcome in the story is a qualitative illustration invented for internal demonstration. None are measured SP²TX data, clinical evidence or finished-product results, and no numeric efficacy readouts appear. No timelines or pending-result placeholders remain. No clinical or finished-product efficacy claim is made. No antibacterial or acne-killing claim is made. No claim states that synthetic melittin is inherently safer, more effective, less allergenic or more sustainable. Current product ingredient identity is not silently changed, and store-page claims remain attributed to the Franz US product pages.
 
 ## Hosting and access
 
