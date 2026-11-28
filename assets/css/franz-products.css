@@ -1,0 +1,85 @@
+/* F5 product ingredient panels. Vanilla CSS, prod- namespace only. */
+
+.prod-panel {
+  position: relative;
+  margin: 26px 0;
+  padding: clamp(20px, 4vw, 30px);
+  background: #f2f6ef;
+  border: 1px solid #cfddd0;
+  border-left: 4px solid var(--prod-accent, #4f7a55);
+  border-radius: 2px;
+}
+
+.prod-panel--toner { --prod-accent: #4f7a55; }
+.prod-panel--patch { --prod-accent: #ad8a4c; }
+.prod-panel--scalp { --prod-accent: #4a6f75; }
+
+.prod-panel__eyebrow {
+  margin: 0 0 10px;
+  color: #46684e;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.prod-panel__title {
+  margin: 0 0 14px;
+  color: #23382c;
+  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  line-height: 1.14;
+  letter-spacing: -.035em;
+}
+
+.prod-panel__body {
+  margin: 0 0 12px;
+  color: #4c604f;
+  font-size: .96rem;
+  line-height: 1.65;
+}
+
+.prod-panel__body:last-of-type {
+  margin-bottom: 0;
+}
+
+.prod-panel__link {
+  display: inline;
+  color: #2f5a36;
+  font-weight: 700;
+  border-bottom: 2px solid #8aa98d;
+  line-height: 1.5;
+  transition: color .18s ease, border-color .18s ease;
+}
+
+.prod-panel__link:hover {
+  color: #1d3b25;
+  border-bottom-color: var(--prod-accent, #2f5a36);
+}
+
+.prod-panel__link:focus-visible {
+  outline: 3px solid #b58c45;
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .prod-panel {
+    margin: 22px 0;
+    padding: 18px 16px;
+  }
+
+  .prod-panel__title {
+    font-size: 1.32rem;
+  }
+
+  .prod-panel__body {
+    font-size: .95rem;
+    line-height: 1.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .prod-panel__link {
+    transition: none;
+  }
+}

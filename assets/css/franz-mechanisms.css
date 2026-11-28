@@ -1,0 +1,203 @@
+/* F2 mechanism explainers. Self-contained, mech- namespaced, no framework. */
+.mech-section {
+  --mech-ink: #1d2732;
+  --mech-muted: #56616d;
+  --mech-bg: #f8f5f0;
+  --mech-card: #ffffff;
+  --mech-line: #ddd6cb;
+  --mech-accent: #8a5a44;
+  --mech-accent-soft: #f1e6dc;
+  --mech-hydrophobic: #c98b5e;
+  --mech-charged: #3f6f8f;
+  color: var(--mech-ink);
+  background: var(--mech-bg);
+  font-family: inherit;
+  line-height: 1.6;
+  padding: 3.25rem 1.25rem;
+}
+.mech-inner { max-width: 68rem; margin: 0 auto; }
+.mech-eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--mech-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.mech-title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.6rem, 4.2vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+.mech-lead { margin: 0; max-width: 64ch; font-size: 1.02rem; }
+.mech-block {
+  margin-top: 2.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--mech-line);
+}
+.mech-block-title { margin: 0 0 0.5rem; font-size: clamp(1.3rem, 3vw, 1.75rem); line-height: 1.2; }
+.mech-block-intro { margin: 0 0 1.25rem; max-width: 68ch; color: var(--mech-muted); }
+.mech-source { margin: 1rem 0 0; font-size: 0.8rem; color: var(--mech-muted); }
+.mech-note {
+  margin: 1rem 0 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--mech-accent);
+  background: var(--mech-accent-soft);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.88rem;
+}
+.mech-jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin: 1.5rem 0 0; }
+.mech-jump a { color: var(--mech-accent); font-size: 0.88rem; font-weight: 600; text-underline-offset: 3px; }
+
+/* Figures, captions and controls */
+.mech-figure {
+  margin: 1.5rem 0 0;
+  padding: 1rem;
+  background: var(--mech-card);
+  border: 1px solid var(--mech-line);
+  border-radius: 14px;
+}
+.mech-figure svg { display: block; width: 100%; height: auto; }
+.mech-caption { margin: 0.75rem 0 0; font-size: 0.87rem; color: var(--mech-muted); }
+.mech-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+.mech-btn {
+  appearance: none;
+  border: 1px solid var(--mech-accent);
+  border-radius: 8px;
+  background: var(--mech-card);
+  color: var(--mech-accent);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+.mech-btn:hover { background: var(--mech-accent-soft); }
+.mech-btn[aria-pressed="true"] { background: var(--mech-accent); color: #fff; }
+.mech-btn:focus-visible,
+.mech-jump a:focus-visible,
+.mech-details summary:focus-visible { outline: 2px solid var(--mech-accent); outline-offset: 3px; }
+
+/* Cross-section labels */
+.mech-svg-label { font-size: 12px; font-weight: 700; fill: #6b4b38; }
+.mech-svg-note { font-size: 11px; fill: #56616d; }
+.mech-marker-text { font-size: 11px; font-weight: 700; fill: #8a5a44; text-anchor: middle; }
+.mech-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.45rem 1.5rem;
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+.mech-legend li { display: flex; align-items: flex-start; gap: 0.55rem; font-size: 0.9rem; }
+.mech-num {
+  flex: 0 0 1.4rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--mech-accent);
+  border-radius: 50%;
+  color: var(--mech-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Signalling flows and technical detail */
+.mech-models { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.25rem; }
+.mech-model { padding: 1.15rem; background: var(--mech-card); border: 1px solid var(--mech-line); border-radius: 14px; }
+.mech-model-title { margin: 0 0 0.4rem; font-size: 1.08rem; line-height: 1.3; }
+.mech-model-context { margin: 0; font-size: 0.88rem; color: var(--mech-muted); }
+.mech-flow { display: flex; align-items: stretch; list-style: none; margin: 1.1rem 0 0; padding: 0; }
+.mech-node {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0.65rem;
+  background: #fbf9f6;
+  border: 1px solid var(--mech-line);
+  border-radius: 10px;
+}
+.mech-node--result { background: var(--mech-accent-soft); border-color: #d8b9a2; }
+.mech-node-label {
+  display: block;
+  color: var(--mech-accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.mech-node-text { display: block; margin-top: 0.25rem; font-size: 0.84rem; line-height: 1.4; }
+.mech-arrow { flex: 0 0 18px; display: flex; align-items: center; justify-content: center; }
+.mech-arrow svg { width: 18px; height: 18px; }
+.mech-details { margin-top: 1rem; padding-top: 0.8rem; border-top: 1px solid var(--mech-line); }
+.mech-details summary { cursor: pointer; color: var(--mech-accent); font-weight: 700; font-size: 0.9rem; }
+.mech-details[open] summary { margin-bottom: 0.5rem; }
+.mech-details p { margin: 0 0 0.6rem; font-size: 0.87rem; color: var(--mech-muted); }
+.mech-pathway { margin: 1.1rem 0 0; font-size: 0.9rem; }
+
+/* Peptide chain and concentration scale */
+.mech-peptide { margin-top: 1.25rem; padding: 1.15rem; background: var(--mech-card); border: 1px solid var(--mech-line); border-radius: 14px; }
+.mech-sequence { margin: 0; font-size: 0.92rem; word-break: break-word; }
+.mech-peptide-chain { display: flex; flex-wrap: wrap; gap: 3px; margin: 1rem 0 0; }
+.mech-res {
+  width: 1.6rem;
+  height: 1.6rem;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.mech-res--hydrophobic { background: var(--mech-hydrophobic); }
+.mech-res--charged { background: var(--mech-charged); }
+.mech-res--boundary { box-shadow: 0 0 0 2px var(--mech-ink); }
+.mech-noscript { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--mech-muted); }
+.mech-peptide-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; list-style: none; margin: 0.9rem 0 0; padding: 0; }
+.mech-peptide-legend li { display: flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; }
+.mech-swatch { width: 0.9rem; height: 0.9rem; border-radius: 3px; display: inline-block; }
+.mech-swatch--hydrophobic { background: var(--mech-hydrophobic); }
+.mech-swatch--charged { background: var(--mech-charged); }
+.mech-scale-title { margin: 1.5rem 0 0.75rem; font-size: 1.05rem; }
+.mech-scale { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+.mech-scale-item { padding: 0.9rem 1rem; background: var(--mech-card); border: 1px solid var(--mech-line); border-radius: 12px; }
+.mech-scale-tag { display: block; color: var(--mech-accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+.mech-scale-item p { margin: 0.35rem 0 0; font-size: 0.87rem; color: var(--mech-muted); }
+
+/* Animation: static base states are fully legible; keyframes only add motion. */
+@keyframes mech-reveal { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes mech-pulse-anim { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.85; } }
+@keyframes mech-divide { from { opacity: 0; transform: scale(0.35); } to { opacity: 1; transform: scale(1); } }
+@keyframes mech-migrate-left { from { transform: translateX(-26px); } to { transform: translateX(0); } }
+@keyframes mech-migrate-right { from { transform: translateX(26px); } to { transform: translateX(0); } }
+.mech-cross .mech-step-1 { animation: mech-reveal 0.9s ease-out 0.2s both; }
+.mech-cross .mech-step-2 { animation: mech-reveal 0.9s ease-out 1.3s both; }
+.mech-cross .mech-step-3 { animation: mech-reveal 0.9s ease-out 2.4s both; }
+.mech-cross .mech-step-4 { animation: mech-reveal 0.9s ease-out 3.5s both; }
+.mech-cross .mech-pulse { animation: mech-pulse-anim 2.8s ease-in-out 2.4s infinite; }
+.mech-cells .mech-cell-new { animation: mech-divide 1.3s ease-out 0.8s both; transform-box: fill-box; transform-origin: center; }
+.mech-cells .mech-migrate-l { animation: mech-migrate-left 2s ease-out 0.3s both; }
+.mech-cells .mech-migrate-r { animation: mech-migrate-right 2s ease-out 0.3s both; }
+
+/* Pause and replay, driven by the mech- JS controller. */
+.mech-figure.mech-paused .mech-anim { animation-play-state: paused !important; }
+.mech-figure.mech-restart .mech-anim { animation: none !important; }
+
+/* Narrow screens: flows stack and rotate their arrows so every label stays readable. */
+@media (max-width: 34rem) {
+  .mech-section { padding: 2.5rem 1rem; }
+  .mech-figure { padding: 0.6rem; }
+  .mech-flow { flex-direction: column; }
+  .mech-arrow { flex: 0 0 18px; height: 18px; }
+  .mech-arrow svg { transform: rotate(90deg); }
+  .mech-model { padding: 0.9rem; }
+  .mech-res { width: 1.45rem; height: 1.45rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mech-figure .mech-anim { animation: none !important; }
+  .mech-section *, .mech-section *::before, .mech-section *::after { transition-duration: 0.01ms !important; }
+}

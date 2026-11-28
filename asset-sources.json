@@ -256,30 +256,67 @@
       "citation": "Lee WR et al., J Invest Dermatol 2014;134(7):1922-1930. doi:10.1038/jid.2014.75. PMID:24496237",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24496237/",
       "finding": "Melittin suppressed pro-inflammatory cytokine expression in heat-killed Propionibacterium acnes-stimulated HaCaT keratinocytes through regulation of NF-kB and MAPK signalling; in a mouse ear model melittin-treated ears showed reduced swelling and granulomatous responses.",
-      "used_on_page": "Skin problem and inflammation mechanism sections"
+      "used_on_page": "Skin cross-section explainer and HaCaT inflammatory-signalling flow",
+      "access_limitation": "Full text subscription-only; abstract verified via NCBI E-utilities. No exact cytokine values or error bars recovered, so no quantitative chart was made."
     },
     {
       "citation": "Sommer A et al., J Biol Chem 2012;287(28):23678-89. doi:10.1074/jbc.M112.362756. PMID:22613720",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22613720/",
       "finding": "In human HaCaT keratinocytes melittin induced ADAM-mediated E-cadherin shedding and TGF-alpha release, EGFR transactivation and ERK1/2 phosphorylation, followed by increased keratinocyte proliferation and enhanced cell migration.",
-      "used_on_page": "Skin-cell behaviour mechanism"
+      "used_on_page": "Keratinocyte proliferation and migration animation"
     },
     {
       "citation": "Park HJ et al., J Inflamm (Lond) 2008;5:7. doi:10.1186/1476-9255-5-7. PMID:18507870",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18507870/",
       "finding": "In RAW264.7 cells melittin inhibited LPS-induced JNK activation and NF-kB-dependent iNOS and COX-2 expression, reducing nitric oxide and PGE2 production.",
-      "used_on_page": "Inflammation mechanism section"
+      "used_on_page": "RAW264.7 inflammatory-signalling flow and qualitative evidence card",
+      "access_limitation": "Abstract reports melittin 0.5-5 ug/mL while figure legends describe 5 or 10 ug/mL; pathway shown qualitatively and the discrepancy is disclosed."
     },
     {
       "citation": "Praphawilai P et al., Insects 2024;15(2):109. doi:10.3390/insects15020109. PMCID:PMC10888738",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10888738/",
       "finding": "MEL-AM (A. mellifera melittin) at 10 ug/mL inhibited nitric oxide production in LPS-stimulated RAW264.7 macrophages by 31.65 +/- 6.52% after 24 h, at concentrations described as non-cytotoxic. Normalized to the stimulated control this is 68.4% of control.",
       "chart_values": {
-        "lps_control_percent": 100,
-        "melittin_10ugml_percent": 68.4,
-        "reduction_percent": 31.7
+        "no_inhibition_mel_am_10ugml_percent": 31.65,
+        "no_inhibition_mel_am_sd_percent": 6.52,
+        "no_inhibition_mel_af_10ugml_percent": 61.84,
+        "no_inhibition_mel_af_sd_percent": 7.11,
+        "mel_af_ic50_ugml": 8.74,
+        "mel_af_ic50_reported_term": 1.12,
+        "remaining_no_signal_mel_am_percent_of_control": 68.4,
+        "control": "LPS 1 ug/mL positive control = 100% signal; untreated negative control, no numeric value in text",
+        "model": "RAW264.7 mouse macrophages, 24 h Griess nitrite assay, mean +/- SD, n=3"
       },
-      "used_on_page": "Evidence chart"
+      "used_on_page": "Three quantitative figures in the published-evidence section"
+    }
+  ],
+  "programmatic_visuals": [
+    {
+      "file": "partials/mechanisms.html",
+      "css": "assets/css/franz-mechanisms.css",
+      "js": "assets/js/franz-mechanisms.js",
+      "provenance": "Programmatic SVG, CSS and vanilla JS diagrams built for this prototype. No AI-generated imagery defines their scientific accuracy.",
+      "contains": [
+        "labelled skin cross-section",
+        "HaCaT and RAW264.7 signalling flows",
+        "keratinocyte proliferation and migration panels",
+        "26-residue amphiphilic peptide chain"
+      ],
+      "controls": "Pause/Replay on two animated figures; prefers-reduced-motion stops animation; static labels and noscript sequence remain legible."
+    },
+    {
+      "file": "partials/evidence.html",
+      "css": "assets/css/franz-evidence.css",
+      "js": "assets/js/franz-evidence.js",
+      "data": "data/evidence.json",
+      "provenance": "Charts generated from values transcribed into data/evidence.json from the cited papers. No interpolated or invented values."
+    },
+    {
+      "file": "partials/biotech.html",
+      "css": "assets/css/franz-biotech.css",
+      "js": "assets/js/franz-biotech.js",
+      "provenance": "Programmatic comparison layout and empty reusable data slots. No SP2TX results are represented.",
+      "background_image": "assets/generated/derived/biotech-synthesis.jpg is the AI-generated lab backdrop recorded in generated[] above; it is illustrative only."
     }
   ]
 }
